@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Added creator attribution and the requested Instagram and VK links.
+
 ## 1.0.0 — first public language reference
 
 - Added a full grammar with observed forms separated from editorial conventions.

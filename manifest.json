@@ -22,6 +22,13 @@
     "docs/phrasebook.md",
     "docs/glossary-notes.md"
   ],
+  "creator": {
+    "name": "Jorundo",
+    "profiles": {
+      "instagram": "https://www.instagram.com/gora_vfx/",
+      "vk": "https://vk.ru/jorundo"
+    }
+  },
   "expression_count": 1000,
   "files": {
     "AGENTS.md": {
@@ -29,24 +36,24 @@
       "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
     },
     "CHANGELOG.md": {
-      "bytes": 388,
-      "sha256": "036bc12d5465b9e4f1209001b37155d1c23bd2a414c854debb85388057de3296"
+      "bytes": 469,
+      "sha256": "b71764b7ada2b6c301472ec9148f466b7496b76cafdfefeb06fcabbacb0deae0"
     },
     "CONTRIBUTING.md": {
       "bytes": 1212,
       "sha256": "8eb2000d2a0d7908c921e66150787e706cf5b3247a40bc898ee0807e4ab22350"
     },
     "README.md": {
-      "bytes": 4398,
-      "sha256": "25a83f1280283e39424e7d07a4990376e87bababb85782360fa9e4badd4c1129"
+      "bytes": 5085,
+      "sha256": "5f4c32fb0b0cc21c4c4bc0c4ca55833e3caf4f30564bb577fa6c9ce01f674a57"
     },
     "RIGHTS.md": {
-      "bytes": 1779,
-      "sha256": "96bb7ab7a5b599c5b42f974dc2052389c1642b554e9fc313c7678fb4e9d53adb"
+      "bytes": 1944,
+      "sha256": "0cf1e2a678d2447640294a849d39c87da406cf04cf0c42648d52b3c72254aba9"
     },
     "YALDONIAN.md": {
-      "bytes": 4382688,
-      "sha256": "6f7449a900ba741b570d22818bd42207e04e5821e4c384f96907141b4845a3ef"
+      "bytes": 4382921,
+      "sha256": "9c4308372e8ab82ce9e0f27908322c4afb470d5e14fb7041f8d8ba9bcb9048dd"
     },
     "data/expressions.jsonl": {
       "bytes": 437404,
@@ -89,8 +96,8 @@
       "sha256": "876ef19c9b6929d99da68cf8468b57be0a35f7b8db9ca889d7073cbb33cf1825"
     },
     "docs/grammar.md": {
-      "bytes": 11599,
-      "sha256": "65dea558087e1cf8ae240e75205ab32e7efe1712e77f0d959f7962c308c1a0e0"
+      "bytes": 11649,
+      "sha256": "17453e27fc7bdfa1496325ec9453bcaa2a0a7a51ab07daf2a14b3c2b7e7901df"
     },
     "docs/orthography.md": {
       "bytes": 525,
@@ -109,7 +116,7 @@
       "sha256": "1347cc92c3d3ae028dbc5ca6a61a1b4cebbe46a97e2ff329134a466a3e663894"
     }
   },
-  "language_database_version": "1.0.0",
+  "language_database_version": "1.0.1",
   "owner_provenance_statement": "Owner states source package was created jointly with ChatGPT and authorized this public push.",
   "project": "Yaldonian",
   "publication_status": "public_release_qa_texts_withheld",
@@ -289,5 +296,5 @@
     "D": 9501
   },
   "uncertain_count": 244,
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

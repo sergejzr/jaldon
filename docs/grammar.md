@@ -1,6 +1,6 @@
 # Yaldonian grammar
 
-Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is intended for ordinary conversation, narrative, news, songs, and technical or official writing. It is not presented as a historical natural language.
+Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is intended for ordinary conversation, narrative, news, songs, and technical or official writing. It is not presented as a historical natural language. The language was created by Jorundo with ChatGPT.
 
 This grammar has two layers. **Observed forms** describe the private QA corpus and are marked A/B/C in the lexicon. **Standard rules** define a consistent way to write new material. Those rules are the current project norm for new writing; they do not retroactively claim that every rule appears in the corpus. Preserve corpus variants when quoting them. New words and expressions are marked D.
 

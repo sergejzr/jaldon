@@ -1,6 +1,12 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
-Portable reference for an evolving artistic Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.
+**Release: 1.0.1**
+
+Portable reference for an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.
+
+## Creator
+
+Yaldonian was created by Jorundo with ChatGPT. [Instagram: @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK: jorundo](https://vk.ru/jorundo).
 
 ## Agent protocol
 
@@ -27,7 +33,7 @@ Preserve names, numbers, facts, quoted spellings, and tone. Do not add profanity
 
 # Yaldonian grammar
 
-Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is intended for ordinary conversation, narrative, news, songs, and technical or official writing. It is not presented as a historical natural language.
+Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is intended for ordinary conversation, narrative, news, songs, and technical or official writing. It is not presented as a historical natural language. The language was created by Jorundo with ChatGPT.
 
 This grammar has two layers. **Observed forms** describe the private QA corpus and are marked A/B/C in the lexicon. **Standard rules** define a consistent way to write new material. Those rules are the current project norm for new writing; they do not retroactively claim that every rule appears in the corpus. Preserve corpus variants when quoting them. New words and expressions are marked D.
 

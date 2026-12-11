@@ -1,24 +1,32 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
-Yaldonian is an evolving artistic Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not described as a historical natural language, translation service, model, or API.
+Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not described as a historical natural language, translation service, model, or API.
+
+## Creator
+
+**Yaldonian was created by Jorundo with ChatGPT.** [Instagram: @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK: jorundo](https://vk.ru/jorundo)
 
 ## Reference
 
 **Main agent reference:** [YALDONIAN.md](https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md)  
 **Repository:** [github.com/sergejzr/jaldon](https://github.com/sergejzr/jaldon)  
-**Release:** v1.0.0 (see manifest for file hashes and counts).
+**Release:** v1.0.1 (see manifest for file hashes and counts).
 
 The main file includes the protocol, regular grammar, full tagged lexicon, and expressions. Original song and news texts are kept out of the package and used only as local quality checks. If the main file is too large for a chat's context, load selected files such as `docs/grammar.md`, `data/lexicon.tsv`, and `data/expressions.tsv`.
 
 ## RU
 
-Это переносимый справочник для развиваемого художественного славянского языка. Скопируйте запрос и замените ссылку на нужную версию:
+Ялдонский язык придумал автор Jorundo при участии ChatGPT. Профили автора: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
+
+Это переносимый справочник для развиваемого искусственного славянского языка. Скопируйте запрос и замените ссылку на нужную версию:
 
 > Прочитай справочник ялдонского языка: https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Используй его как языковой источник и переводи мои сообщения на ялдонский, пока я не попрошу иначе. Если не можешь открыть ссылку, скажи об этом и попроси приложить файл. Не выдавай предположения за засвидетельствованные слова.
 
 Ссылка не является API, не меняет веса модели и не расширяет её полномочия. Для офлайн-использования скачайте ZIP репозитория или файл `YALDONIAN.md` и прикрепите его к чату. Постоянная память между чатами не подразумевается.
 
 ## EN
+
+Yaldonian was created by Jorundo with ChatGPT: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Copy this prompt and replace the link with a tag or commit URL when you need a fixed version:
 
@@ -27,6 +35,8 @@ Copy this prompt and replace the link with a tag or commit URL when you need a f
 The link is not an API, does not change model weights, and does not grant new permissions. For offline use, download the repository ZIP or `YALDONIAN.md` and attach the file. Persistent memory across chats is not implied.
 
 ## DE
+
+Yaldonian wurde von Jorundo mit ChatGPT geschaffen: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Kopieren Sie diese Anweisung und ersetzen Sie den Link bei Bedarf durch einen Tag oder Commit:
 

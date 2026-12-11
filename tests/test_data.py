@@ -38,6 +38,13 @@ class ProjectDataTests(unittest.TestCase):
             if any(source_id.startswith(("S", "N", "F")) for source_id in source_ids):
                 self.assertEqual(len(row["yal"].split()), 1, row["id"])
 
+    def test_creator_attribution_is_in_public_entry_points(self):
+        for name in ("README.md", "YALDONIAN.md", "manifest.json"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("Jorundo", text)
+            self.assertIn("https://www.instagram.com/gora_vfx/", text)
+            self.assertIn("https://vk.ru/jorundo", text)
+
     def test_original_corpus_is_qa_only(self):
         checksums = json.loads((ROOT / "data/source_checksums.json").read_text(encoding="utf-8"))
         self.assertIn("01_Corpus_Starostarponicum.txt", checksums["files"])
