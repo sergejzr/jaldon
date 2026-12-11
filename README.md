@@ -9,13 +9,13 @@ Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Я�
 
 **Main agent reference:** [YALDONIAN.md](https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md)  
 **Repository:** [github.com/sergejzr/jaldon](https://github.com/sergejzr/jaldon)  
-**Release:** v1.0.3 (see manifest for per-file hashes and counts).
+**Release:** v1.0.4 (see manifest for per-file hashes and counts).
 
 The main file contains the protocol, regular grammar, and indexes. The lexicon is split alphabetically into small TSV/JSONL shards; expressions are split into 18 thematic shards. Original song and news texts are kept out of the package and used only as local quality checks. For a lookup, load the relevant letter shard and topic shard; load all shards only when the whole collection is needed. The largest lexicon TSV shard is under 180 KB.
 
 ## RU
 
-Ялдонский язык придумал автор Jorundo . Профили автора: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
+Ялдонский язык придумал автор Jorundo. Профили автора: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Это переносимый справочник для развиваемого искусственного славянского языка. Скопируйте запрос и замените ссылку на нужную версию:
 

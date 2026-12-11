@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Made the owner-provided opening and closing lines mandatory for complete news texts.
+- Added the news rule to the grammar, translation protocol, and generated reference.
+
 ## 1.0.3
 
 - Split the lexicon into alphabetic, size-limited TSV/JSONL shards.

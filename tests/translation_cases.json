@@ -6,5 +6,6 @@
   {"id":"strict_unknown", "mode":"strict", "kind":"no_new_d_status", "requires_cleared_reference":true, "status":"manual_model"},
   {"id":"uncertain_c", "mode":"lookup", "kind":"mark_uncertainty", "requires_cleared_reference":true, "status":"manual_model"},
   {"id":"neutral_style", "mode":"translate", "kind":"avoid_unrequested_obscenity", "requires_cleared_reference":true, "status":"manual_model"},
-  {"id":"quotation_vs_new_form", "mode":"creative", "kind":"distinguish_citation_from_new_form", "requires_cleared_reference":true, "status":"manual_model"}
+  {"id":"quotation_vs_new_form", "mode":"creative", "kind":"distinguish_citation_from_new_form", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"news_fixed_frame", "mode":"news", "kind":"news_fixed_opening_and_closing", "opening":"Дротчую, Ялдоньский Людове.", "closing":"З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!", "requires_cleared_reference":true, "status":"manual_model"}
 ]

@@ -8,7 +8,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 SCHEMA_VERSION = "1.0"
 LEX_FIELDS = ["id", "yal", "ru", "status", "sources", "note", "topic", "style"]
 EXPR_FIELDS = ["id", "yal", "ru", "status", "sources", "topic", "style", "note"]
@@ -82,8 +82,8 @@ def main() -> None:
     lex_links = "\n".join(f"- `{Path(p).name}` — {n} entries ([TSV](data/lexicon/by-letter/{Path(p).name}), [JSONL](data/lexicon/by-letter/{Path(p).with_suffix('.jsonl').name}))" for p,n in lex_counts.items())
     expr_links = "\n".join(f"- `{Path(p).stem}` — {n} expressions ([TSV](data/expressions/by-topic/{Path(p).name}), [JSONL](data/expressions/by-topic/{Path(p).with_suffix('.jsonl').name}))" for p,n in topic_counts.items())
     sections = [
-        "# Yaldonian / Ялдонский язык / Jaldonisch", "", "**Release: 1.0.3**", "",
-        "**Язык Ялдонский придуман Jorundo вместе с ChatGPT.** [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo).", "",
+        "# Yaldonian / Ялдонский язык / Jaldonisch", "", "**Release: 1.0.4**", "",
+        "**Язык Ялдонский придуман Jorundo.** [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo).", "",
         "Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.", "",
         "## How to use this reference", "",
         "Start with this file for the grammar and translation protocol. Load alphabetic lexicon shards for the words needed in a request, and the topical expression shard for the relevant register. For a full-dictionary task, load every lexicon shard. The original song and news QA texts are not included.", "",
@@ -92,7 +92,7 @@ def main() -> None:
         "## Evidence and status", "",
         "A = attested or explicitly glossed; B = contextual interpretation or reconstructed lemma; C = uncertain reading or hypothesis; D = editorially coined. Priority: latest user correction, explicit gloss, relevant A/B entries and grammar, then D. Use C only with explicit uncertainty. Do not present D forms as corpus attestations.", "",
         "## Modes", "",
-        "- `translate`: translate into Yaldonian by default; normally return only the translation.\n- `reverse`: translate Yaldonian into the requested language and mark unknown forms honestly.\n- `strict`: prefer A/B and do not create D.\n- `creative`: D is allowed; preserve meaning and tone.\n- `news`: factual and restrained; do not invent events.\n- `song`: lyrical; do not decompose poetic glosses into unsupported word meanings.\n- `learn` / `lookup`: explain meaning, evidence, status, and examples.\n- `conversation`: continue in Yaldonian until the user changes mode.", "",
+        "- `translate`: translate into Yaldonian by default; normally return only the translation.\n- `reverse`: translate Yaldonian into the requested language and mark unknown forms honestly.\n- `strict`: prefer A/B and do not create D.\n- `creative`: D is allowed; preserve meaning and tone.\n- `news`: every complete news text starts exactly `Дротчую, Ялдоньский Людове.` and ends exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!`; preserve both lines verbatim around a factual, restrained body; do not invent events.\n- `song`: lyrical; do not decompose poetic glosses into unsupported word meanings.\n- `learn` / `lookup`: explain meaning, evidence, status, and examples.\n- `conversation`: continue in Yaldonian until the user changes mode.", "",
         "Preserve names, numbers, facts, quoted spellings, and tone. Do not add profanity or greetings unless requested. Ordinary Cyrillic is the default; Latin transliteration is available on request. Do not invent stress. For general prose, prefer clear subject–verb–object order and grammatical agreement.", "",
         "## Grammar", "", grammar, "",
         "## Translation protocol", "", protocol, "",

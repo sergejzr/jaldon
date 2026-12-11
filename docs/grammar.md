@@ -103,7 +103,7 @@ Diminutives and affectionate forms may use `-очка`, `-енька`, or `-юш
 
 ## 8. Registers
 
-- **News:** factual, concise, and restrained; do not invent events.
+- **News:** every complete news text must begin exactly `Дротчую, Ялдоньский Людове.` and end exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!` Preserve these fixed opening and closing lines verbatim, with the news body between them. The body remains factual, concise, and restrained; do not invent events.
 - **Song:** imagery and rhythm are welcome; preserve meaning and do not treat test texts as required source vocabulary.
 - **Fairy tale:** narrative sequencing, clear agents, and past forms.
 - **Daily dialogue:** short, direct phrases; no automatic greeting in every reply.

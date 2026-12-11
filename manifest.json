@@ -178,24 +178,24 @@
       "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
     },
     "CHANGELOG.md": {
-      "bytes": 764,
-      "sha256": "3b02a1b5ecbe8fa4d85dd76592649a9c495276181db07561cfd0b5514a470315"
+      "bytes": 947,
+      "sha256": "170a0c8b6f4efee010810471b5d71fe89af92e8a8701b72c82bc83e54dfb84f9"
     },
     "CONTRIBUTING.md": {
       "bytes": 1459,
       "sha256": "9e547cc6d5114c55a57ed21db0da8a0859b4e8a592118c7c2b60c08987086ad6"
     },
     "README.md": {
-      "bytes": 5729,
-      "sha256": "194130b3f21a58a047638b6b62a08e72c76cacae4a79dc779e49edc3b920b9a3"
+      "bytes": 5518,
+      "sha256": "84bbb8b1173cef38b5380d32193e04a356ad2192278fb9537650f9e2a6ec92de"
     },
     "RIGHTS.md": {
-      "bytes": 1944,
-      "sha256": "0cf1e2a678d2447640294a849d39c87da406cf04cf0c42648d52b3c72254aba9"
+      "bytes": 1377,
+      "sha256": "8c97d0e72286696d092616d8c6e7168233ebce1d03770e947b25733d1a80c2df"
     },
     "YALDONIAN.md": {
-      "bytes": 23527,
-      "sha256": "9c5036850e23a45a18448f2f6ed9088957fe1b7bb56a7c71d3fa34cfe2c7498c"
+      "bytes": 24545,
+      "sha256": "b5154d7653ef2b07bf6d73f430b402a634a420d917180b44abfc6d7455c17c12"
     },
     "data/expressions/README.md": {
       "bytes": 1799,
@@ -726,8 +726,8 @@
       "sha256": "077453ea317c904ae049e0533c9af3ca46c6ae19fc2579bdc2dbfcb7bc4ed277"
     },
     "docs/grammar.md": {
-      "bytes": 11649,
-      "sha256": "17453e27fc7bdfa1496325ec9453bcaa2a0a7a51ab07daf2a14b3c2b7e7901df"
+      "bytes": 12042,
+      "sha256": "b6b265b891e89b11cd4c2d4f943cf7ff6bdd12b4b46f8217f1cb182dc1685712"
     },
     "docs/orthography.md": {
       "bytes": 525,
@@ -738,15 +738,15 @@
       "sha256": "6cc96176dffd03a53a1cc3e80a7bc81e267ff06945abbb782ba0215e005fe5e4"
     },
     "docs/translation.md": {
-      "bytes": 1697,
-      "sha256": "86905a2b89a3126556aee170c8561e227ba6703c775e777748d3aecd3f9df3e4"
+      "bytes": 2022,
+      "sha256": "4da3029e081c4c46d2c3b8beae339ce095cba7ba7e130d70744248f1d36dbba0"
     },
     "llms.txt": {
       "bytes": 503,
       "sha256": "600fb6864484cac939e813eaa052fee34055639e79cfa9127ddd755f8f240585"
     }
   },
-  "language_database_version": "1.0.3",
+  "language_database_version": "1.0.4",
   "lexicon_shards": {
     "data/lexicon/by-letter/а.tsv": 3,
     "data/lexicon/by-letter/б.tsv": 36,
@@ -973,5 +973,5 @@
     "D": 9501
   },
   "uncertain_count": 244,
-  "version": "1.0.3"
+  "version": "1.0.4"
 }

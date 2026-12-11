@@ -1,8 +1,8 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
-**Release: 1.0.3**
+**Release: 1.0.4**
 
-**Язык Ялдонский придуман Jorundo вместе с ChatGPT.** [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo).
+**Язык Ялдонский придуман Jorundo.** [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo).
 
 Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.
 
@@ -24,7 +24,7 @@ A = attested or explicitly glossed; B = contextual interpretation or reconstruct
 - `reverse`: translate Yaldonian into the requested language and mark unknown forms honestly.
 - `strict`: prefer A/B and do not create D.
 - `creative`: D is allowed; preserve meaning and tone.
-- `news`: factual and restrained; do not invent events.
+- `news`: every complete news text starts exactly `Дротчую, Ялдоньский Людове.` and ends exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!`; preserve both lines verbatim around a factual, restrained body; do not invent events.
 - `song`: lyrical; do not decompose poetic glosses into unsupported word meanings.
 - `learn` / `lookup`: explain meaning, evidence, status, and examples.
 - `conversation`: continue in Yaldonian until the user changes mode.
@@ -138,7 +138,7 @@ Diminutives and affectionate forms may use `-очка`, `-енька`, or `-юш
 
 ## 8. Registers
 
-- **News:** factual, concise, and restrained; do not invent events.
+- **News:** every complete news text must begin exactly `Дротчую, Ялдоньский Людове.` and end exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!` Preserve these fixed opening and closing lines verbatim, with the news body between them. The body remains factual, concise, and restrained; do not invent events.
 - **Song:** imagery and rhythm are welcome; preserve meaning and do not treat test texts as required source vocabulary.
 - **Fairy tale:** narrative sequencing, clear agents, and past forms.
 - **Daily dialogue:** short, direct phrases; no automatic greeting in every reply.
@@ -171,7 +171,7 @@ C entries are uncertain and must not be used as exact matches without saying so.
 - `reverse`: translate Yaldonian into Russian, German, English, or the requested language; mark unknown forms honestly.
 - `strict`: prefer A/B; preserve a gap with a clear Slavic-like phrase or state the gap; do not create D.
 - `creative`: D forms are allowed; preserve meaning and tone, and identify new forms when useful.
-- `news`: factual, restrained, and without invented events.
+- `news`: every complete news text starts exactly `Дротчую, Ялдоньский Людове.` and ends exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!`; preserve both lines verbatim around the factual, restrained body, without invented events.
 - `song`: lyrical; do not replace a user-supplied lyric with new text or infer word-by-word meanings from a whole-line gloss.
 - `learn` / `lookup`: explain meaning, status, source, and examples.
 - `conversation`: continue in Yaldonian until the user changes mode.

@@ -40,7 +40,7 @@ class ProjectDataTests(unittest.TestCase):
         kinds = {case["kind"] for case in cases}
         self.assertTrue({"exact_allowed_gloss", "meaning_preservation", "preserve_names_numbers",
                          "no_new_d_status", "mark_uncertainty", "avoid_unrequested_obscenity",
-                         "distinguish_citation_from_new_form"}.issubset(kinds))
+                         "distinguish_citation_from_new_form", "news_fixed_opening_and_closing"}.issubset(kinds))
         self.assertTrue(all(case["status"] == "manual_model" for case in cases))
 
     def test_creator_attribution_in_public_entry_points(self):

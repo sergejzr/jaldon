@@ -16,7 +16,7 @@ C entries are uncertain and must not be used as exact matches without saying so.
 - `reverse`: translate Yaldonian into Russian, German, English, or the requested language; mark unknown forms honestly.
 - `strict`: prefer A/B; preserve a gap with a clear Slavic-like phrase or state the gap; do not create D.
 - `creative`: D forms are allowed; preserve meaning and tone, and identify new forms when useful.
-- `news`: factual, restrained, and without invented events.
+- `news`: every complete news text starts exactly `Дротчую, Ялдоньский Людове.` and ends exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!`; preserve both lines verbatim around the factual, restrained body, without invented events.
 - `song`: lyrical; do not replace a user-supplied lyric with new text or infer word-by-word meanings from a whole-line gloss.
 - `learn` / `lookup`: explain meaning, status, source, and examples.
 - `conversation`: continue in Yaldonian until the user changes mode.
