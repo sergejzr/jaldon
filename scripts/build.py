@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 SCHEMA_VERSION = "1.0"
 LEX_FIELDS = ["id", "yal", "ru", "status", "sources", "note", "topic", "style"]
 EXPR_FIELDS = ["id", "yal", "ru", "status", "sources", "topic", "style", "note"]
@@ -54,7 +54,7 @@ def main() -> None:
     protocol = (ROOT / "docs/translation.md").read_text(encoding="utf-8")
     sections = [
         "# Yaldonian / Ялдонский язык / Jaldonisch", "",
-        "**Release: 1.0.1**", "",
+        "**Release: 1.0.2**", "",
         "Portable reference for an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.", "",
         "## Creator", "",
         "Yaldonian was created by Jorundo with ChatGPT. [Instagram: @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK: jorundo](https://vk.ru/jorundo).", "",

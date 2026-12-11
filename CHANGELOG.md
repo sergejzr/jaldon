@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Moved creator attribution to a prominent block at the top of the README.
+
 ## 1.0.1
 
 - Added creator attribution and the requested Instagram and VK links.

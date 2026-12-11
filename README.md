@@ -1,16 +1,15 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
+> **Язык Ялдонский придуман Jorundo вместе с ChatGPT.**  
+> [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo)
+
 Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not described as a historical natural language, translation service, model, or API.
-
-## Creator
-
-**Yaldonian was created by Jorundo with ChatGPT.** [Instagram: @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK: jorundo](https://vk.ru/jorundo)
 
 ## Reference
 
 **Main agent reference:** [YALDONIAN.md](https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md)  
 **Repository:** [github.com/sergejzr/jaldon](https://github.com/sergejzr/jaldon)  
-**Release:** v1.0.1 (see manifest for file hashes and counts).
+**Release:** v1.0.2 (see manifest for file hashes and counts).
 
 The main file includes the protocol, regular grammar, full tagged lexicon, and expressions. Original song and news texts are kept out of the package and used only as local quality checks. If the main file is too large for a chat's context, load selected files such as `docs/grammar.md`, `data/lexicon.tsv`, and `data/expressions.tsv`.
 

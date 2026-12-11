@@ -1,6 +1,6 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
-**Release: 1.0.1**
+**Release: 1.0.2**
 
 Portable reference for an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not a historical natural language, translation API, or model.
 

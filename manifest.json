@@ -36,16 +36,16 @@
       "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
     },
     "CHANGELOG.md": {
-      "bytes": 469,
-      "sha256": "b71764b7ada2b6c301472ec9148f466b7496b76cafdfefeb06fcabbacb0deae0"
+      "bytes": 555,
+      "sha256": "fa543b8b9244a8871e5734fb65d49a1484a661aca0cbd1fe0e2052630cc036c6"
     },
     "CONTRIBUTING.md": {
       "bytes": 1212,
       "sha256": "8eb2000d2a0d7908c921e66150787e706cf5b3247a40bc898ee0807e4ab22350"
     },
     "README.md": {
-      "bytes": 5085,
-      "sha256": "5f4c32fb0b0cc21c4c4bc0c4ca55833e3caf4f30564bb577fa6c9ce01f674a57"
+      "bytes": 5109,
+      "sha256": "69585abb939fb2b0a13a55d82c3998c8728e6856a4117f84e9106cc6671e118d"
     },
     "RIGHTS.md": {
       "bytes": 1944,
@@ -53,7 +53,7 @@
     },
     "YALDONIAN.md": {
       "bytes": 4382921,
-      "sha256": "9c4308372e8ab82ce9e0f27908322c4afb470d5e14fb7041f8d8ba9bcb9048dd"
+      "sha256": "7526be623dbec2f7389889f2f31092da19bf2edac5130b6dbc9290aef3f7cd4e"
     },
     "data/expressions.jsonl": {
       "bytes": 437404,
@@ -116,7 +116,7 @@
       "sha256": "1347cc92c3d3ae028dbc5ca6a61a1b4cebbe46a97e2ff329134a466a3e663894"
     }
   },
-  "language_database_version": "1.0.1",
+  "language_database_version": "1.0.2",
   "owner_provenance_statement": "Owner states source package was created jointly with ChatGPT and authorized this public push.",
   "project": "Yaldonian",
   "publication_status": "public_release_qa_texts_withheld",
@@ -296,5 +296,5 @@
     "D": 9501
   },
   "uncertain_count": 244,
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
