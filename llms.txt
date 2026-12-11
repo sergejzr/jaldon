@@ -1,0 +1,11 @@
+# Yaldonian language reference
+
+- Main self-contained reference: YALDONIAN.md
+- Grammar: docs/grammar.md
+- Translation protocol: docs/translation.md
+- Orthography: docs/orthography.md
+- Lexicon (TSV): data/lexicon.tsv
+- Lexicon (JSONL): data/lexicon.jsonl
+- Expressions (TSV): data/expressions.tsv
+- Corpus: data/corpus/01_Corpus_Starostarponicum.txt
+- Source IDs, hashes, and counts: data/sources.json, data/source_checksums.json, manifest.json

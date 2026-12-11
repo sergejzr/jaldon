@@ -1,0 +1,8 @@
+# Changelog
+
+## 1.0.0 — first public language reference
+
+- Added a full grammar with observed forms separated from editorial conventions.
+- Published the 10,000-record tagged lexicon and 1,000 tagged expressions.
+- Preserved the original corpus byte-for-byte and added source IDs, hashes, uncertainty records, and a wordform index.
+- Added a reproducible offline builder and validator.

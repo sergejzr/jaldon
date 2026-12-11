@@ -1,0 +1,50 @@
+{
+  "encoding": "UTF-8 or UTF-8 BOM",
+  "files": {
+    "00_Bot_Prompt.txt": {
+      "bytes": 9805,
+      "sha256": "c3bfc707d207e44e89a5c9a3e77b8ef643da6ab9266ddb24537b4d196d8d4b77"
+    },
+    "01_Corpus_Starostarponicum.txt": {
+      "bytes": 17849,
+      "sha256": "4f41d9a0741d640b5f479373cda6ee3da1b5137dd07430fc8186d0c33dfe4092"
+    },
+    "02_Grammatica_Starostarponica.txt": {
+      "bytes": 15541,
+      "sha256": "a8d0dd697a4f4810d384a1e5848895a7fe5524c454e5abc1c5954e0cd4d79170"
+    },
+    "03_Lexicon_Starostarponicum.tsv": {
+      "bytes": 201256,
+      "sha256": "0b3b0315aec683ad4b023c2d6e805e0a90fa54f667409efea331ba926060d7c8"
+    },
+    "03_Lexicon_Starostarponicum.txt": {
+      "bytes": 212700,
+      "sha256": "58c69aa2687d9c95fd69084bdef683c8c7150e3dec89b94547982006cf149572"
+    },
+    "04_Nejasnye_slova.txt": {
+      "bytes": 17706,
+      "sha256": "6a94567f83284836488abc1af3a0fb53ba89ec9e6069e1f937f62612be8a77f6"
+    },
+    "05_Index_korpusa.txt": {
+      "bytes": 29568,
+      "sha256": "05f5a81c90b58c14b83b0fd63231dd28aca6fb2904e39349c6f14d98ce8b0500"
+    },
+    "06_Phrasebook_and_tests.txt": {
+      "bytes": 9360,
+      "sha256": "1ae452f94d0d1bdf35f94d64e5ac655bdd93d29c10376af8456c5da6170a36eb"
+    },
+    "07_Additional_neologisms.txt": {
+      "bytes": 9411,
+      "sha256": "93f18f0a48ca519e8d684ffef11d8608112a6b8c01ceb09104028d1238268fb9"
+    },
+    "08_Knowledge_Combined.txt": {
+      "bytes": 282942,
+      "sha256": "e6602e41b600172e3213b62ca037e04a93f510cbdf0999544c8b21f311068fdd"
+    },
+    "README_DE.txt": {
+      "bytes": 4455,
+      "sha256": "e93f9aa68e8f573624839085ebb406235be21cf89f3f72e5f300f24fa8d8ed2f"
+    }
+  },
+  "package_version": "StarponGPT_Sprachpaket_v1"
+}

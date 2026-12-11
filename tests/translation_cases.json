@@ -1,0 +1,10 @@
+[
+  {"id":"exact_gloss", "mode":"strict", "kind":"exact_allowed_gloss", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"reverse_translation", "mode":"reverse", "kind":"meaning_preservation", "target":"user_language", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"multilingual_request", "mode":"translate", "kind":"respond_in_request_language", "languages":["ru","de","en"], "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"names_and_numbers", "mode":"translate", "kind":"preserve_names_numbers", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"strict_unknown", "mode":"strict", "kind":"no_new_d_status", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"uncertain_c", "mode":"lookup", "kind":"mark_uncertainty", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"neutral_style", "mode":"translate", "kind":"avoid_unrequested_obscenity", "requires_cleared_reference":true, "status":"manual_model"},
+  {"id":"quotation_vs_new_form", "mode":"creative", "kind":"distinguish_citation_from_new_form", "requires_cleared_reference":true, "status":"manual_model"}
+]

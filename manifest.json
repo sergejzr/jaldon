@@ -1,0 +1,293 @@
+{
+  "components": [
+    "README.md",
+    "AGENTS.md",
+    "RIGHTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "llms.txt",
+    "YALDONIAN.md",
+    "data/lexicon.tsv",
+    "data/lexicon.jsonl",
+    "data/expressions.tsv",
+    "data/expressions.jsonl",
+    "data/uncertain.tsv",
+    "data/wordform-index.txt",
+    "data/neologisms-source.txt",
+    "data/sources.json",
+    "data/source_checksums.json",
+    "docs/grammar.md",
+    "docs/orthography.md",
+    "docs/translation.md",
+    "docs/phrasebook.md",
+    "docs/glossary-notes.md"
+  ],
+  "expression_count": 1000,
+  "files": {
+    "AGENTS.md": {
+      "bytes": 470,
+      "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
+    },
+    "CHANGELOG.md": {
+      "bytes": 388,
+      "sha256": "036bc12d5465b9e4f1209001b37155d1c23bd2a414c854debb85388057de3296"
+    },
+    "CONTRIBUTING.md": {
+      "bytes": 1212,
+      "sha256": "8eb2000d2a0d7908c921e66150787e706cf5b3247a40bc898ee0807e4ab22350"
+    },
+    "README.md": {
+      "bytes": 4398,
+      "sha256": "25a83f1280283e39424e7d07a4990376e87bababb85782360fa9e4badd4c1129"
+    },
+    "RIGHTS.md": {
+      "bytes": 1779,
+      "sha256": "96bb7ab7a5b599c5b42f974dc2052389c1642b554e9fc313c7678fb4e9d53adb"
+    },
+    "YALDONIAN.md": {
+      "bytes": 4382688,
+      "sha256": "6f7449a900ba741b570d22818bd42207e04e5821e4c384f96907141b4845a3ef"
+    },
+    "data/expressions.jsonl": {
+      "bytes": 437404,
+      "sha256": "39a4b9430d8d6975e06e33abeaea5cb8ee4af5937459261e1446edc9d89e12e1"
+    },
+    "data/expressions.tsv": {
+      "bytes": 344446,
+      "sha256": "7f4008b37a3afced6a89258d3c28fb810ac8bd5e24c58c052204e745e431bf3b"
+    },
+    "data/lexicon.jsonl": {
+      "bytes": 5211533,
+      "sha256": "d83c428f06c4f89345fb215e2c47a32eaed09c60b19a77f71d3064a088d2df77"
+    },
+    "data/lexicon.tsv": {
+      "bytes": 4022077,
+      "sha256": "4562b3eb7b49f6e1e625bad80be0a34c3ad6b3c960f969807d9bf22e86504d7b"
+    },
+    "data/neologisms-source.txt": {
+      "bytes": 9411,
+      "sha256": "93f18f0a48ca519e8d684ffef11d8608112a6b8c01ceb09104028d1238268fb9"
+    },
+    "data/source_checksums.json": {
+      "bytes": 1723,
+      "sha256": "d5eb540990c2ee7367dad99b267d0996654a1db22ffee4e3fe5242908736abb6"
+    },
+    "data/sources.json": {
+      "bytes": 5629,
+      "sha256": "5b063c2f0b913870d03584515040ef76d51d44c407d4a82678d62ff1ce32e16f"
+    },
+    "data/uncertain.tsv": {
+      "bytes": 15828,
+      "sha256": "cf9332c61542430d7b49c63aa6fa86db52399e2c1f300928139ee371bb3af6e6"
+    },
+    "data/wordform-index.txt": {
+      "bytes": 29568,
+      "sha256": "05f5a81c90b58c14b83b0fd63231dd28aca6fb2904e39349c6f14d98ce8b0500"
+    },
+    "docs/glossary-notes.md": {
+      "bytes": 703,
+      "sha256": "876ef19c9b6929d99da68cf8468b57be0a35f7b8db9ca889d7073cbb33cf1825"
+    },
+    "docs/grammar.md": {
+      "bytes": 11599,
+      "sha256": "65dea558087e1cf8ae240e75205ab32e7efe1712e77f0d959f7962c308c1a0e0"
+    },
+    "docs/orthography.md": {
+      "bytes": 525,
+      "sha256": "3eb845ca484a68bf72907b6c4c62c0073b65da8c155eb6dc7ece57e14a488ec1"
+    },
+    "docs/phrasebook.md": {
+      "bytes": 425,
+      "sha256": "9d6fde363fb6890fd29f39eb311d512c35d3e2e7aefc4e9164e6f9a007890c10"
+    },
+    "docs/translation.md": {
+      "bytes": 1697,
+      "sha256": "86905a2b89a3126556aee170c8561e227ba6703c775e777748d3aecd3f9df3e4"
+    },
+    "llms.txt": {
+      "bytes": 446,
+      "sha256": "1347cc92c3d3ae028dbc5ca6a61a1b4cebbe46a97e2ff329134a466a3e663894"
+    }
+  },
+  "language_database_version": "1.0.0",
+  "owner_provenance_statement": "Owner states source package was created jointly with ChatGPT and authorized this public push.",
+  "project": "Yaldonian",
+  "publication_status": "public_release_qa_texts_withheld",
+  "record_count": 10000,
+  "schema_version": "1.0",
+  "source_ids": [
+    {
+      "id": "S01",
+      "text_included": false,
+      "title": "Мандалупа",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N01",
+      "text_included": false,
+      "title": "Красопыздья и происхождение языков",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N02",
+      "text_included": false,
+      "title": "Синхрочлюпие, эстрада, археология",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N03",
+      "text_included": false,
+      "title": "Пниснадрючка и Наебанк",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S02",
+      "text_included": false,
+      "title": "Вафляночка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S03",
+      "text_included": false,
+      "title": "Шмыздя Пыздя",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S04",
+      "text_included": false,
+      "title": "Потуши",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S05",
+      "text_included": false,
+      "title": "Вратоблудочка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N04",
+      "text_included": false,
+      "title": "Шмызде Пызде и шмур допуст",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N05",
+      "text_included": false,
+      "title": "Долбожинки, свиношмары, красопызницы",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S06",
+      "text_included": false,
+      "title": "Я прощелья прасю",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S07",
+      "text_included": false,
+      "title": "Потна скуха",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S08",
+      "text_included": false,
+      "title": "Пожалей ватруньку",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S09",
+      "text_included": false,
+      "title": "Модно вошка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S10",
+      "text_included": false,
+      "title": "Сальной тропкой",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "F01",
+      "text_included": false,
+      "title": "Разрозненные строки и имена",
+      "type": "fragment",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "F02",
+      "text_included": false,
+      "title": "Разрозненные строки",
+      "type": "fragment",
+      "use": "local quality-check source only"
+    }
+  ],
+  "source_package_sha256": {
+    "00_Bot_Prompt.txt": {
+      "bytes": 9805,
+      "sha256": "c3bfc707d207e44e89a5c9a3e77b8ef643da6ab9266ddb24537b4d196d8d4b77"
+    },
+    "01_Corpus_Starostarponicum.txt": {
+      "bytes": 17849,
+      "sha256": "4f41d9a0741d640b5f479373cda6ee3da1b5137dd07430fc8186d0c33dfe4092"
+    },
+    "02_Grammatica_Starostarponica.txt": {
+      "bytes": 15541,
+      "sha256": "a8d0dd697a4f4810d384a1e5848895a7fe5524c454e5abc1c5954e0cd4d79170"
+    },
+    "03_Lexicon_Starostarponicum.tsv": {
+      "bytes": 201256,
+      "sha256": "0b3b0315aec683ad4b023c2d6e805e0a90fa54f667409efea331ba926060d7c8"
+    },
+    "03_Lexicon_Starostarponicum.txt": {
+      "bytes": 212700,
+      "sha256": "58c69aa2687d9c95fd69084bdef683c8c7150e3dec89b94547982006cf149572"
+    },
+    "04_Nejasnye_slova.txt": {
+      "bytes": 17706,
+      "sha256": "6a94567f83284836488abc1af3a0fb53ba89ec9e6069e1f937f62612be8a77f6"
+    },
+    "05_Index_korpusa.txt": {
+      "bytes": 29568,
+      "sha256": "05f5a81c90b58c14b83b0fd63231dd28aca6fb2904e39349c6f14d98ce8b0500"
+    },
+    "06_Phrasebook_and_tests.txt": {
+      "bytes": 9360,
+      "sha256": "1ae452f94d0d1bdf35f94d64e5ac655bdd93d29c10376af8456c5da6170a36eb"
+    },
+    "07_Additional_neologisms.txt": {
+      "bytes": 9411,
+      "sha256": "93f18f0a48ca519e8d684ffef11d8608112a6b8c01ceb09104028d1238268fb9"
+    },
+    "08_Knowledge_Combined.txt": {
+      "bytes": 282942,
+      "sha256": "e6602e41b600172e3213b62ca037e04a93f510cbdf0999544c8b21f311068fdd"
+    },
+    "README_DE.txt": {
+      "bytes": 4455,
+      "sha256": "e93f9aa68e8f573624839085ebb406235be21cf89f3f72e5f300f24fa8d8ed2f"
+    }
+  },
+  "status_counts": {
+    "A": 220,
+    "B": 279,
+    "C": 0,
+    "D": 9501
+  },
+  "uncertain_count": 244,
+  "version": "1.0.0"
+}
