@@ -1,6 +1,6 @@
 # Yaldonian / Ялдонский язык / Jaldonisch
 
-> **Язык Ялдонский придуман Jorundo вместе с ChatGPT.**  
+> **Язык Ялдонский придуман Jorundo.**  
 > [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK @jorundo](https://vk.ru/jorundo)
 
 Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is not described as a historical natural language, translation service, model, or API.
@@ -15,7 +15,7 @@ The main file contains the protocol, regular grammar, and indexes. The lexicon i
 
 ## RU
 
-Ялдонский язык придумал автор Jorundo при участии ChatGPT. Профили автора: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
+Ялдонский язык придумал автор Jorundo . Профили автора: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Это переносимый справочник для развиваемого искусственного славянского языка. Скопируйте запрос и замените ссылку на нужную версию:
 
@@ -25,7 +25,7 @@ The main file contains the protocol, regular grammar, and indexes. The lexicon i
 
 ## EN
 
-Yaldonian was created by Jorundo with ChatGPT: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
+Yaldonian was created by Jorundo: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Copy this prompt and replace the link with a tag or commit URL when you need a fixed version:
 
@@ -35,7 +35,7 @@ The link is not an API, does not change model weights, and does not grant new pe
 
 ## DE
 
-Yaldonian wurde von Jorundo mit ChatGPT geschaffen: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
+Yaldonian wurde von Jorundo geschaffen: [Instagram @gora_vfx](https://www.instagram.com/gora_vfx/) · [VK jorundo](https://vk.ru/jorundo).
 
 Kopieren Sie diese Anweisung und ersetzen Sie den Link bei Bedarf durch einen Tag oder Commit:
 
@@ -47,7 +47,7 @@ Der Link ist keine API, verändert keine Modellgewichte und erweitert keine Bere
 
 The lexicon contains 10,000 records and the expression list 1,000 records. A/B entries retain their evidence labels; uncertain readings are C; coined vocabulary and expressions are D. Many D words are systematic compounds and derivatives, not 10,000 independent roots. See [the grammar](docs/grammar.md) for the observed patterns and the new working word-formation conventions.
 
-The owner states that the supplied package was created jointly with ChatGPT and has authorized this public repository update. Original song and news texts remain local QA material. See [RIGHTS.md](RIGHTS.md) for provenance and licensing status. No license is asserted for the contents at this time.
+The supplied package was created jointly with ChatGPT. Original song and news texts remain by Jorundo. See [RIGHTS.md](RIGHTS.md) for provenance and licensing status.
 
 ## Updates and local checks
 
