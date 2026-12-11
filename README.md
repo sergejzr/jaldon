@@ -9,9 +9,9 @@ Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Я�
 
 **Main agent reference:** [YALDONIAN.md](https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md)  
 **Repository:** [github.com/sergejzr/jaldon](https://github.com/sergejzr/jaldon)  
-**Release:** v1.0.2 (see manifest for file hashes and counts).
+**Release:** v1.0.3 (see manifest for per-file hashes and counts).
 
-The main file includes the protocol, regular grammar, full tagged lexicon, and expressions. Original song and news texts are kept out of the package and used only as local quality checks. If the main file is too large for a chat's context, load selected files such as `docs/grammar.md`, `data/lexicon.tsv`, and `data/expressions.tsv`.
+The main file contains the protocol, regular grammar, and indexes. The lexicon is split alphabetically into small TSV/JSONL shards; expressions are split into 18 thematic shards. Original song and news texts are kept out of the package and used only as local quality checks. For a lookup, load the relevant letter shard and topic shard; load all shards only when the whole collection is needed. The largest lexicon TSV shard is under 180 KB.
 
 ## RU
 
@@ -19,7 +19,7 @@ The main file includes the protocol, regular grammar, full tagged lexicon, and e
 
 Это переносимый справочник для развиваемого искусственного славянского языка. Скопируйте запрос и замените ссылку на нужную версию:
 
-> Прочитай справочник ялдонского языка: https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Используй его как языковой источник и переводи мои сообщения на ялдонский, пока я не попрошу иначе. Если не можешь открыть ссылку, скажи об этом и попроси приложить файл. Не выдавай предположения за засвидетельствованные слова.
+> Прочитай справочник ялдонского языка: https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Используй его как языковой источник и переводи мои сообщения на ялдонский, пока я не попрошу иначе. После справочника открой алфавитный файл словаря для нужной буквы и тематический файл выражений, если он нужен. Если не можешь открыть ссылку или части, скажи об этом и попроси приложить файлы. Не выдавай предположения за засвидетельствованные слова.
 
 Ссылка не является API, не меняет веса модели и не расширяет её полномочия. Для офлайн-использования скачайте ZIP репозитория или файл `YALDONIAN.md` и прикрепите его к чату. Постоянная память между чатами не подразумевается.
 
@@ -29,7 +29,7 @@ Yaldonian was created by Jorundo with ChatGPT: [Instagram @gora_vfx](https://www
 
 Copy this prompt and replace the link with a tag or commit URL when you need a fixed version:
 
-> Read the Yaldonian language reference at https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Use it as a linguistic reference and translate my messages into Yaldonian until I ask otherwise. If you cannot access the link, tell me and ask for the file. Do not present guesses as attested words.
+> Read the Yaldonian language reference at https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Use it as a linguistic reference and translate my messages into Yaldonian until I ask otherwise. Then open the alphabetic lexicon shard for the relevant headword and the relevant topic shard for expressions. If you cannot access the reference or a shard, tell me and ask for the files. Do not present guesses as attested words.
 
 The link is not an API, does not change model weights, and does not grant new permissions. For offline use, download the repository ZIP or `YALDONIAN.md` and attach the file. Persistent memory across chats is not implied.
 
@@ -39,7 +39,7 @@ Yaldonian wurde von Jorundo mit ChatGPT geschaffen: [Instagram @gora_vfx](https:
 
 Kopieren Sie diese Anweisung und ersetzen Sie den Link bei Bedarf durch einen Tag oder Commit:
 
-> Lies die Yaldonian-Referenz unter https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Verwende sie als Sprachquelle und übersetze meine Nachrichten ins Yaldonian, bis ich etwas anderes sage. Wenn du den Link nicht öffnen kannst, sag es bitte und bitte mich um die Datei. Gib Vermutungen nicht als belegte Wörter aus.
+> Lies die Yaldonian-Referenz unter https://raw.githubusercontent.com/sergejzr/jaldon/main/YALDONIAN.md. Verwende sie als Sprachquelle und übersetze meine Nachrichten ins Yaldonian, bis ich etwas anderes sage. Öffne anschließend den alphabetischen Wörterbuchteil für den benötigten Anfangsbuchstaben und bei Bedarf den thematischen Ausdrucksteil. Wenn du Referenz oder Teile nicht öffnen kannst, sag es bitte und bitte mich um die Dateien. Gib Vermutungen nicht als belegte Wörter aus.
 
 Der Link ist keine API, verändert keine Modellgewichte und erweitert keine Berechtigungen. Für die Offline-Nutzung laden Sie das Repository-ZIP oder `YALDONIAN.md` herunter und fügen Sie die Datei zum Chat hinzu. Ein dauerhaftes Gedächtnis zwischen Chats ist nicht zugesichert.
 

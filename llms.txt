@@ -1,11 +1,11 @@
 # Yaldonian language reference
 
-- Main self-contained reference: YALDONIAN.md
+- Main grammar and data index: YALDONIAN.md
+- Alphabetic lexicon shard index: data/lexicon/README.md
+- Thematic expression shard index: data/expressions/README.md
 - Grammar: docs/grammar.md
 - Translation protocol: docs/translation.md
 - Orthography: docs/orthography.md
-- Lexicon (TSV): data/lexicon.tsv
-- Lexicon (JSONL): data/lexicon.jsonl
-- Expressions (TSV): data/expressions.tsv
-- Corpus: data/corpus/01_Corpus_Starostarponicum.txt
-- Source IDs, hashes, and counts: data/sources.json, data/source_checksums.json, manifest.json
+- Uncertain readings: data/uncertain.tsv
+- Corpus wordform index: data/wordform-index.txt
+- Source IDs, hashes, counts, and per-shard sizes: data/sources.json, data/source_checksums.json, manifest.json

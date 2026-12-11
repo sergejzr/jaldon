@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Split the lexicon into alphabetic, size-limited TSV/JSONL shards.
+- Split expressions into thematic TSV/JSONL shards.
+- Replaced the oversized combined file with a compact grammar and data index.
+
 ## 1.0.2
 
 - Moved creator attribution to a prominent block at the top of the README.

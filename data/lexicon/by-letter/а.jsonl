@@ -1,0 +1,3 @@
+{"id": "base-0001", "kind": "word_or_phrase", "note": "Общеcлавянская/русская прозрачная форма, присутствует в корпусе.", "ru": "а", "sources": ["N03", "N04", "S04", "S07"], "status": "A", "style": "neutral_general", "topic": "general", "yal": "а"}
+{"id": "base-0002", "kind": "word_or_phrase", "note": "Редакторская лемма или контекстный смысл; конкретная форма может отсутствовать в оригинале.", "ru": "археолог", "sources": [], "status": "B", "style": "neutral_general", "topic": "general", "yal": "архиошмар"}
+{"id": "base-0003", "kind": "word_or_phrase", "note": "Контекстная интерпретация; не все значения подтверждены отдельно.", "ru": "археологи", "sources": ["N02"], "status": "B", "style": "neutral_general", "topic": "general", "yal": "архиошмары"}

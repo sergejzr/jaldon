@@ -7,10 +7,6 @@
     "CONTRIBUTING.md",
     "llms.txt",
     "YALDONIAN.md",
-    "data/lexicon.tsv",
-    "data/lexicon.jsonl",
-    "data/expressions.tsv",
-    "data/expressions.jsonl",
     "data/uncertain.tsv",
     "data/wordform-index.txt",
     "data/neologisms-source.txt",
@@ -20,7 +16,133 @@
     "docs/orthography.md",
     "docs/translation.md",
     "docs/phrasebook.md",
-    "docs/glossary-notes.md"
+    "docs/glossary-notes.md",
+    "data/lexicon/README.md",
+    "data/expressions/README.md",
+    "data/expressions/by-topic/craft.jsonl",
+    "data/expressions/by-topic/craft.tsv",
+    "data/expressions/by-topic/culture.jsonl",
+    "data/expressions/by-topic/culture.tsv",
+    "data/expressions/by-topic/daily_life.jsonl",
+    "data/expressions/by-topic/daily_life.tsv",
+    "data/expressions/by-topic/education.jsonl",
+    "data/expressions/by-topic/education.tsv",
+    "data/expressions/by-topic/environment.jsonl",
+    "data/expressions/by-topic/environment.tsv",
+    "data/expressions/by-topic/fairy_tale.jsonl",
+    "data/expressions/by-topic/fairy_tale.tsv",
+    "data/expressions/by-topic/family.jsonl",
+    "data/expressions/by-topic/family.tsv",
+    "data/expressions/by-topic/finance.jsonl",
+    "data/expressions/by-topic/finance.tsv",
+    "data/expressions/by-topic/food.jsonl",
+    "data/expressions/by-topic/food.tsv",
+    "data/expressions/by-topic/health.jsonl",
+    "data/expressions/by-topic/health.tsv",
+    "data/expressions/by-topic/nature.jsonl",
+    "data/expressions/by-topic/nature.tsv",
+    "data/expressions/by-topic/news.jsonl",
+    "data/expressions/by-topic/news.tsv",
+    "data/expressions/by-topic/official.jsonl",
+    "data/expressions/by-topic/official.tsv",
+    "data/expressions/by-topic/professional.jsonl",
+    "data/expressions/by-topic/professional.tsv",
+    "data/expressions/by-topic/song.jsonl",
+    "data/expressions/by-topic/song.tsv",
+    "data/expressions/by-topic/sport.jsonl",
+    "data/expressions/by-topic/sport.tsv",
+    "data/expressions/by-topic/technology.jsonl",
+    "data/expressions/by-topic/technology.tsv",
+    "data/expressions/by-topic/travel.jsonl",
+    "data/expressions/by-topic/travel.tsv",
+    "data/lexicon/by-letter/а.jsonl",
+    "data/lexicon/by-letter/а.tsv",
+    "data/lexicon/by-letter/б.jsonl",
+    "data/lexicon/by-letter/б.tsv",
+    "data/lexicon/by-letter/в.jsonl",
+    "data/lexicon/by-letter/в.tsv",
+    "data/lexicon/by-letter/г-01.jsonl",
+    "data/lexicon/by-letter/г-01.tsv",
+    "data/lexicon/by-letter/г-02.jsonl",
+    "data/lexicon/by-letter/г-02.tsv",
+    "data/lexicon/by-letter/д-01.jsonl",
+    "data/lexicon/by-letter/д-01.tsv",
+    "data/lexicon/by-letter/д-02.jsonl",
+    "data/lexicon/by-letter/д-02.tsv",
+    "data/lexicon/by-letter/е.jsonl",
+    "data/lexicon/by-letter/е.tsv",
+    "data/lexicon/by-letter/ж.jsonl",
+    "data/lexicon/by-letter/ж.tsv",
+    "data/lexicon/by-letter/з.jsonl",
+    "data/lexicon/by-letter/з.tsv",
+    "data/lexicon/by-letter/и.jsonl",
+    "data/lexicon/by-letter/и.tsv",
+    "data/lexicon/by-letter/к-01.jsonl",
+    "data/lexicon/by-letter/к-01.tsv",
+    "data/lexicon/by-letter/к-02.jsonl",
+    "data/lexicon/by-letter/к-02.tsv",
+    "data/lexicon/by-letter/к-03.jsonl",
+    "data/lexicon/by-letter/к-03.tsv",
+    "data/lexicon/by-letter/л-01.jsonl",
+    "data/lexicon/by-letter/л-01.tsv",
+    "data/lexicon/by-letter/л-02.jsonl",
+    "data/lexicon/by-letter/л-02.tsv",
+    "data/lexicon/by-letter/м-01.jsonl",
+    "data/lexicon/by-letter/м-01.tsv",
+    "data/lexicon/by-letter/м-02.jsonl",
+    "data/lexicon/by-letter/м-02.tsv",
+    "data/lexicon/by-letter/н-01.jsonl",
+    "data/lexicon/by-letter/н-01.tsv",
+    "data/lexicon/by-letter/н-02.jsonl",
+    "data/lexicon/by-letter/н-02.tsv",
+    "data/lexicon/by-letter/о.jsonl",
+    "data/lexicon/by-letter/о.tsv",
+    "data/lexicon/by-letter/п-01.jsonl",
+    "data/lexicon/by-letter/п-01.tsv",
+    "data/lexicon/by-letter/п-02.jsonl",
+    "data/lexicon/by-letter/п-02.tsv",
+    "data/lexicon/by-letter/п-03.jsonl",
+    "data/lexicon/by-letter/п-03.tsv",
+    "data/lexicon/by-letter/п-04.jsonl",
+    "data/lexicon/by-letter/п-04.tsv",
+    "data/lexicon/by-letter/п-05.jsonl",
+    "data/lexicon/by-letter/п-05.tsv",
+    "data/lexicon/by-letter/р.jsonl",
+    "data/lexicon/by-letter/р.tsv",
+    "data/lexicon/by-letter/с-01.jsonl",
+    "data/lexicon/by-letter/с-01.tsv",
+    "data/lexicon/by-letter/с-02.jsonl",
+    "data/lexicon/by-letter/с-02.tsv",
+    "data/lexicon/by-letter/с-03.jsonl",
+    "data/lexicon/by-letter/с-03.tsv",
+    "data/lexicon/by-letter/с-04.jsonl",
+    "data/lexicon/by-letter/с-04.tsv",
+    "data/lexicon/by-letter/т-01.jsonl",
+    "data/lexicon/by-letter/т-01.tsv",
+    "data/lexicon/by-letter/т-02.jsonl",
+    "data/lexicon/by-letter/т-02.tsv",
+    "data/lexicon/by-letter/т-03.jsonl",
+    "data/lexicon/by-letter/т-03.tsv",
+    "data/lexicon/by-letter/у-01.jsonl",
+    "data/lexicon/by-letter/у-01.tsv",
+    "data/lexicon/by-letter/у-02.jsonl",
+    "data/lexicon/by-letter/у-02.tsv",
+    "data/lexicon/by-letter/ф.jsonl",
+    "data/lexicon/by-letter/ф.tsv",
+    "data/lexicon/by-letter/х.jsonl",
+    "data/lexicon/by-letter/х.tsv",
+    "data/lexicon/by-letter/ц.jsonl",
+    "data/lexicon/by-letter/ц.tsv",
+    "data/lexicon/by-letter/ч.jsonl",
+    "data/lexicon/by-letter/ч.tsv",
+    "data/lexicon/by-letter/ш.jsonl",
+    "data/lexicon/by-letter/ш.tsv",
+    "data/lexicon/by-letter/э-01.jsonl",
+    "data/lexicon/by-letter/э-01.tsv",
+    "data/lexicon/by-letter/э-02.jsonl",
+    "data/lexicon/by-letter/э-02.tsv",
+    "data/lexicon/by-letter/я.jsonl",
+    "data/lexicon/by-letter/я.tsv"
   ],
   "creator": {
     "name": "Jorundo",
@@ -30,46 +152,554 @@
     }
   },
   "expression_count": 1000,
+  "expression_shards": {
+    "data/expressions/by-topic/craft.tsv": 49,
+    "data/expressions/by-topic/culture.tsv": 51,
+    "data/expressions/by-topic/daily_life.tsv": 110,
+    "data/expressions/by-topic/education.tsv": 52,
+    "data/expressions/by-topic/environment.tsv": 50,
+    "data/expressions/by-topic/fairy_tale.tsv": 50,
+    "data/expressions/by-topic/family.tsv": 51,
+    "data/expressions/by-topic/finance.tsv": 54,
+    "data/expressions/by-topic/food.tsv": 51,
+    "data/expressions/by-topic/health.tsv": 51,
+    "data/expressions/by-topic/nature.tsv": 55,
+    "data/expressions/by-topic/news.tsv": 52,
+    "data/expressions/by-topic/official.tsv": 56,
+    "data/expressions/by-topic/professional.tsv": 53,
+    "data/expressions/by-topic/song.tsv": 57,
+    "data/expressions/by-topic/sport.tsv": 52,
+    "data/expressions/by-topic/technology.tsv": 55,
+    "data/expressions/by-topic/travel.tsv": 51
+  },
   "files": {
     "AGENTS.md": {
       "bytes": 470,
       "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
     },
     "CHANGELOG.md": {
-      "bytes": 555,
-      "sha256": "fa543b8b9244a8871e5734fb65d49a1484a661aca0cbd1fe0e2052630cc036c6"
+      "bytes": 764,
+      "sha256": "3b02a1b5ecbe8fa4d85dd76592649a9c495276181db07561cfd0b5514a470315"
     },
     "CONTRIBUTING.md": {
-      "bytes": 1212,
-      "sha256": "8eb2000d2a0d7908c921e66150787e706cf5b3247a40bc898ee0807e4ab22350"
+      "bytes": 1459,
+      "sha256": "9e547cc6d5114c55a57ed21db0da8a0859b4e8a592118c7c2b60c08987086ad6"
     },
     "README.md": {
-      "bytes": 5109,
-      "sha256": "69585abb939fb2b0a13a55d82c3998c8728e6856a4117f84e9106cc6671e118d"
+      "bytes": 5729,
+      "sha256": "194130b3f21a58a047638b6b62a08e72c76cacae4a79dc779e49edc3b920b9a3"
     },
     "RIGHTS.md": {
       "bytes": 1944,
       "sha256": "0cf1e2a678d2447640294a849d39c87da406cf04cf0c42648d52b3c72254aba9"
     },
     "YALDONIAN.md": {
-      "bytes": 4382921,
-      "sha256": "7526be623dbec2f7389889f2f31092da19bf2edac5130b6dbc9290aef3f7cd4e"
+      "bytes": 23527,
+      "sha256": "9c5036850e23a45a18448f2f6ed9088957fe1b7bb56a7c71d3fa34cfe2c7498c"
     },
-    "data/expressions.jsonl": {
-      "bytes": 437404,
-      "sha256": "39a4b9430d8d6975e06e33abeaea5cb8ee4af5937459261e1446edc9d89e12e1"
+    "data/expressions/README.md": {
+      "bytes": 1799,
+      "sha256": "e9d6d246343e0b0a3f35de7337b23bb6c519f6ef3a1c04c1455c31630f7292f2"
     },
-    "data/expressions.tsv": {
-      "bytes": 344446,
-      "sha256": "7f4008b37a3afced6a89258d3c28fb810ac8bd5e24c58c052204e745e431bf3b"
+    "data/expressions/by-topic/craft.jsonl": {
+      "bytes": 23021,
+      "sha256": "896290d6f5aa18f16c46f13c816b81ea41f28a8aa578a3cfe5b15f6830123002"
     },
-    "data/lexicon.jsonl": {
-      "bytes": 5211533,
-      "sha256": "d83c428f06c4f89345fb215e2c47a32eaed09c60b19a77f71d3064a088d2df77"
+    "data/expressions/by-topic/craft.tsv": {
+      "bytes": 18506,
+      "sha256": "892fdf937314cb34045d49e42dcce1c38e6d516a291c304e526f1e25e8001d36"
     },
-    "data/lexicon.tsv": {
-      "bytes": 4022077,
-      "sha256": "4562b3eb7b49f6e1e625bad80be0a34c3ad6b3c960f969807d9bf22e86504d7b"
+    "data/expressions/by-topic/culture.jsonl": {
+      "bytes": 23165,
+      "sha256": "d34b6ef4529ab3bd2756931db00ca947d6af1c4456cf839055fe88eef93bf3a9"
+    },
+    "data/expressions/by-topic/culture.tsv": {
+      "bytes": 18464,
+      "sha256": "4438bc078cf9af88c9c373a5d089491b128c9486215ec02ab2731a17e910689f"
+    },
+    "data/expressions/by-topic/daily_life.jsonl": {
+      "bytes": 40619,
+      "sha256": "41ba1a1770d7af8d2e273d08f2f43a6918bbd3d101e763ffa762a74b78bcb7a6"
+    },
+    "data/expressions/by-topic/daily_life.tsv": {
+      "bytes": 30431,
+      "sha256": "ed31230426732ac156a2037080d040ce6e74c66879ac4d9d92e867cd61f70b95"
+    },
+    "data/expressions/by-topic/education.jsonl": {
+      "bytes": 23403,
+      "sha256": "0d5f1bd9723cb42df71e28f423150395c0f2b6b166538662148cbd659890291a"
+    },
+    "data/expressions/by-topic/education.tsv": {
+      "bytes": 18609,
+      "sha256": "435215b9369280b60d159d67634275d3c78e7949047f20efd91b1c6cbc4cdf7c"
+    },
+    "data/expressions/by-topic/environment.jsonl": {
+      "bytes": 22383,
+      "sha256": "aab300497b844e49c6d4fc0fd885fdef96c8bb131543be7398d6eb1b154a1e6e"
+    },
+    "data/expressions/by-topic/environment.tsv": {
+      "bytes": 17775,
+      "sha256": "9673aec554d7da61f5e8ed9bc4dbe90a76c1fed98bece56f479b3e2303bae452"
+    },
+    "data/expressions/by-topic/fairy_tale.jsonl": {
+      "bytes": 22909,
+      "sha256": "49c0faaf284c6a78878aeae0a93c8607483b66a54d88f9ee87d619e2ae4f2505"
+    },
+    "data/expressions/by-topic/fairy_tale.tsv": {
+      "bytes": 18301,
+      "sha256": "a182e1ca29ed40efd155e32025315c74596e0677280bd003067fd9391a78cba1"
+    },
+    "data/expressions/by-topic/family.jsonl": {
+      "bytes": 22753,
+      "sha256": "ee1be71e10691062b97fbc8b59bb558945163043dc20af25c4ee3b98dffd2762"
+    },
+    "data/expressions/by-topic/family.tsv": {
+      "bytes": 18052,
+      "sha256": "84b755819edfc0cf88e654a227af7364ad2e16eb9a86fd775ebf6500e18f8e0b"
+    },
+    "data/expressions/by-topic/finance.jsonl": {
+      "bytes": 23490,
+      "sha256": "ff80a0e2a2eb73e8dd0e1643a2d02ae638c084749adb64b579ee0b4d652b6766"
+    },
+    "data/expressions/by-topic/finance.tsv": {
+      "bytes": 18510,
+      "sha256": "550912c60773831736b7af61f2fb9a6fe2a9b53b4557e3d8fb28ead5b467b787"
+    },
+    "data/expressions/by-topic/food.jsonl": {
+      "bytes": 22181,
+      "sha256": "8be09b8db71240a348dcb559485bec2b7d8490baa3e130aab009c722d45bdb15"
+    },
+    "data/expressions/by-topic/food.tsv": {
+      "bytes": 17480,
+      "sha256": "d05aa4d0040c9fccd80f83e07f8b69c0a5930586dc85e6c32bebfe0c30847ad9"
+    },
+    "data/expressions/by-topic/health.jsonl": {
+      "bytes": 23132,
+      "sha256": "70f25c11a9399762a12194b7a4e86d2bf55626fa0a0d7d8a291f20967c7263b5"
+    },
+    "data/expressions/by-topic/health.tsv": {
+      "bytes": 18431,
+      "sha256": "2848b04c862f0452e9bfe1019a3d28ce44cc403014fe675957fdfd326311368e"
+    },
+    "data/expressions/by-topic/nature.jsonl": {
+      "bytes": 23758,
+      "sha256": "c162f3dcad861c30cf4d4974667c62ccd5d322fd91d7a0117984d5b180604cbc"
+    },
+    "data/expressions/by-topic/nature.tsv": {
+      "bytes": 18685,
+      "sha256": "d1c1b4e007495da53252c2a58781e6486d83ba773a389b15cc9eea640d86f2e1"
+    },
+    "data/expressions/by-topic/news.jsonl": {
+      "bytes": 23419,
+      "sha256": "5e24fabc9a253635eb9cecec0edd32c8cb0a241056b627145539f8bf6769b34c"
+    },
+    "data/expressions/by-topic/news.tsv": {
+      "bytes": 18625,
+      "sha256": "3776ffce247d9f809111d3ff5084e8af61c77d87d2d7e3993b0b4301d385ffcd"
+    },
+    "data/expressions/by-topic/official.jsonl": {
+      "bytes": 24677,
+      "sha256": "8a41958ab6f5ed8da025e7251475690df814b4765e7c6cbcc7662d672ff9cf52"
+    },
+    "data/expressions/by-topic/official.tsv": {
+      "bytes": 19511,
+      "sha256": "e25cc133cc3e0cc9c9c409fb6a41ad2198c6ab16a349f93205a8c1156e7e306c"
+    },
+    "data/expressions/by-topic/professional.jsonl": {
+      "bytes": 23886,
+      "sha256": "193a8e71fda9947493f647118258fa1ec838e3e41f10b0d721e18047381a2af6"
+    },
+    "data/expressions/by-topic/professional.tsv": {
+      "bytes": 18999,
+      "sha256": "1a812c1f3743dabe860f357fe663714fbd330f2d8fa767373d84d5eeac28f5fb"
+    },
+    "data/expressions/by-topic/song.jsonl": {
+      "bytes": 24596,
+      "sha256": "9f79d15cdd9d84f42b145f4b90bd89b90921b7450b17c8fc17cb349c556e414b"
+    },
+    "data/expressions/by-topic/song.tsv": {
+      "bytes": 19337,
+      "sha256": "fbc048368116dc89cc02a2a0c4e7e84da718a362ae035deeb6bb475676cba2ed"
+    },
+    "data/expressions/by-topic/sport.jsonl": {
+      "bytes": 23216,
+      "sha256": "071062cfd13172a121b4cb3ccf9cb1be86e71ceb04ea36b9d5cbcee96ab7c236"
+    },
+    "data/expressions/by-topic/sport.tsv": {
+      "bytes": 18422,
+      "sha256": "ad8baa0874d05d273faa58cb20aae3c4a1554bd4a7a943545333e4b6465c637f"
+    },
+    "data/expressions/by-topic/technology.jsonl": {
+      "bytes": 24274,
+      "sha256": "54712f0f864b9bf1e8838a4d4fa5314a53edf08e65978ba551ce2edcef2fba64"
+    },
+    "data/expressions/by-topic/technology.tsv": {
+      "bytes": 19201,
+      "sha256": "e53edf9b65ea017c62c65117cc0dba7386528d85cebc3615b98cd8b46a947684"
+    },
+    "data/expressions/by-topic/travel.jsonl": {
+      "bytes": 22522,
+      "sha256": "75683ba4f4b8043da9b3b13ac985235429b77613490892a16fed2fd88e027e1e"
+    },
+    "data/expressions/by-topic/travel.tsv": {
+      "bytes": 17821,
+      "sha256": "b10febb696773696a499f9516a6287783bb38bd8c375426043ec30e7991b59a5"
+    },
+    "data/lexicon/README.md": {
+      "bytes": 3946,
+      "sha256": "bde1df6bbaf1e8bb291e8d183f7b64eb5106f322783e6a19e173ceae2ed9429a"
+    },
+    "data/lexicon/by-letter/а.jsonl": {
+      "bytes": 989,
+      "sha256": "884feced1b3e3e2f8b04df7c86ad7e3479f4f9bfcfa483a910df0f393235e52d"
+    },
+    "data/lexicon/by-letter/а.tsv": {
+      "bytes": 667,
+      "sha256": "7ddf35e718cb2001f939faab90ccf01f27480bae14ee4f3b15ad9001a39894ed"
+    },
+    "data/lexicon/by-letter/б.jsonl": {
+      "bytes": 11975,
+      "sha256": "4b4acc62b1e30631f9292f0504b60dcda55c1cdeedc77a6927c2ee5669aa221e"
+    },
+    "data/lexicon/by-letter/б.tsv": {
+      "bytes": 7730,
+      "sha256": "51cc5f77a826655b64fe5d77327b61680568e9dc662881aef508f9c598278a87"
+    },
+    "data/lexicon/by-letter/в.jsonl": {
+      "bytes": 23072,
+      "sha256": "be7ef8c1f1e43413892459eeab26bd576a29ab53ddfc3335e3b275c956c09dc2"
+    },
+    "data/lexicon/by-letter/в.tsv": {
+      "bytes": 15011,
+      "sha256": "d239029e98b20712f721da17e79ea4715b1ce6522ba990f5911cb8aa0eb3c0c1"
+    },
+    "data/lexicon/by-letter/г-01.jsonl": {
+      "bytes": 232637,
+      "sha256": "ee79491aef75038ac80be73bc12a2fbc0e4fb115adf804c2d80ebae7991cdde0"
+    },
+    "data/lexicon/by-letter/г-01.tsv": {
+      "bytes": 179905,
+      "sha256": "6426a69de8842fe8cfa7e9542e961297d86b357b8f8aea18e57750f17346e75e"
+    },
+    "data/lexicon/by-letter/г-02.jsonl": {
+      "bytes": 57012,
+      "sha256": "106b20cbcdcf3e1b34e1986c674e60f00ba0f0374ce7932ba75a1e3da5157da7"
+    },
+    "data/lexicon/by-letter/г-02.tsv": {
+      "bytes": 43980,
+      "sha256": "b934e82783ca1986d6549ed388a4149984c6c1590580ccca7c7b7ad3e40b9749"
+    },
+    "data/lexicon/by-letter/д-01.jsonl": {
+      "bytes": 232781,
+      "sha256": "3055d383d4dca7c17c1ddee0899d6362dd36b69992dd388c64d838f5c59bceb1"
+    },
+    "data/lexicon/by-letter/д-01.tsv": {
+      "bytes": 179659,
+      "sha256": "d18ca5503a7817112853783616b1e3491701cad72d8ecfc9eea8c49bbba65493"
+    },
+    "data/lexicon/by-letter/д-02.jsonl": {
+      "bytes": 57252,
+      "sha256": "fcd3feeacbeee4aedff84b4bc940ea5e114315f3312f64ca40de4a03402709e4"
+    },
+    "data/lexicon/by-letter/д-02.tsv": {
+      "bytes": 43259,
+      "sha256": "ae18c40c8b5d44146ad3388144df7d3b5833967d68e99f0979ab9c20460974ff"
+    },
+    "data/lexicon/by-letter/е.jsonl": {
+      "bytes": 893,
+      "sha256": "9eae414642bf5a1777b0b2c47b0307b9fa92b53c700cbe8bc38cc73650769be1"
+    },
+    "data/lexicon/by-letter/е.tsv": {
+      "bytes": 578,
+      "sha256": "e3ea624ffb9164934afd337ee01f41fbec46b0ea2a36f9aca9ec4ca23d7d74ac"
+    },
+    "data/lexicon/by-letter/ж.jsonl": {
+      "bytes": 4552,
+      "sha256": "b23c918c6ebdf622ba6bc7ebfc9c7f41c9d7d18be6ef79c82d297134063d284a"
+    },
+    "data/lexicon/by-letter/ж.tsv": {
+      "bytes": 3044,
+      "sha256": "609019b8a3426e6a9d95cafa04278908ac0517dddebaee9a798b82d95dae67db"
+    },
+    "data/lexicon/by-letter/з.jsonl": {
+      "bytes": 17048,
+      "sha256": "101129dbdcb4fc0bcb6cf2e91f613fc45d2cde5b0dabf3508ea14ffc641aaaec"
+    },
+    "data/lexicon/by-letter/з.tsv": {
+      "bytes": 11515,
+      "sha256": "65a1594035fe2ce1af6190d059e37f4518dff21701fbdc9118b1315c91511c8b"
+    },
+    "data/lexicon/by-letter/и.jsonl": {
+      "bytes": 3819,
+      "sha256": "4ac7b875071ed108046d2ae070d2ea66911abe77dcc1289c95513d83af3bd1a9"
+    },
+    "data/lexicon/by-letter/и.tsv": {
+      "bytes": 2405,
+      "sha256": "a20c18e39082d18dab4aea787c03782cfeb63e9fdec50725f1fd14bef62c32c6"
+    },
+    "data/lexicon/by-letter/к-01.jsonl": {
+      "bytes": 232257,
+      "sha256": "525c8c5a2dbf9c82f7a51068594676f37497c5cbdc8a7193ecd674f4667c324f"
+    },
+    "data/lexicon/by-letter/к-01.tsv": {
+      "bytes": 179992,
+      "sha256": "3ed33cf748e569eb5b7618141952f12ecf7e5d795deb1886cf30d8c96119c8ea"
+    },
+    "data/lexicon/by-letter/к-02.jsonl": {
+      "bytes": 230519,
+      "sha256": "37f32204cd78ed0b4eeb9d32576b324b5c07c8df3c22215a86e9c74c1346064a"
+    },
+    "data/lexicon/by-letter/к-02.tsv": {
+      "bytes": 179634,
+      "sha256": "067cd876669995db65a960a40c5bdfb5e412de292bf330af6490ccab2edaf7b8"
+    },
+    "data/lexicon/by-letter/к-03.jsonl": {
+      "bytes": 100426,
+      "sha256": "dbf161657a9fe641d797fad56e42e12dbe5925e422ed97a6b7dad334b1f4ab3b"
+    },
+    "data/lexicon/by-letter/к-03.tsv": {
+      "bytes": 77866,
+      "sha256": "0abc234213a242909f2816b3ab814e6e638f9f7c1df568ed709e4a600d5e75e3"
+    },
+    "data/lexicon/by-letter/л-01.jsonl": {
+      "bytes": 230905,
+      "sha256": "c16532c4f5ffca2cb244d79ce5749dd23447c506eff03c4d3d88cc741f90ce20"
+    },
+    "data/lexicon/by-letter/л-01.tsv": {
+      "bytes": 179900,
+      "sha256": "f0a564bb85d5e983445f2149bf218c1be2e7bdf8f357b4184aad8c6f788e6d91"
+    },
+    "data/lexicon/by-letter/л-02.jsonl": {
+      "bytes": 42256,
+      "sha256": "80ce09e235c1a13391abd6ff826800c9d59d0dd169f33d27630acec89db9978c"
+    },
+    "data/lexicon/by-letter/л-02.tsv": {
+      "bytes": 32182,
+      "sha256": "2067123d8cba3ce422bdd80b25e7abc846c4702c248fb8cfd4eac5a297fb2bfe"
+    },
+    "data/lexicon/by-letter/м-01.jsonl": {
+      "bytes": 229195,
+      "sha256": "3a001ee824798464fde887a7a9b0da393a0591225f6f0d3a670f6baa1d895ae0"
+    },
+    "data/lexicon/by-letter/м-01.tsv": {
+      "bytes": 179618,
+      "sha256": "c737f22f544a6085d8f6b6b42e8332923ad2a4f0ee8e82c6868badd766a2484d"
+    },
+    "data/lexicon/by-letter/м-02.jsonl": {
+      "bytes": 53688,
+      "sha256": "089c5c186e4e349e7d36b4bd42aedf22ab092284ed26aa5511b28233f72271a1"
+    },
+    "data/lexicon/by-letter/м-02.tsv": {
+      "bytes": 40625,
+      "sha256": "3cb378b6fa137a55627760336abe1ca158b6f35612bb0960faa43dbe9b9b45af"
+    },
+    "data/lexicon/by-letter/н-01.jsonl": {
+      "bytes": 233914,
+      "sha256": "76322426ffb543d2ca7b87ef188005e88f959a734bf1225972cbac43ea7ca2a8"
+    },
+    "data/lexicon/by-letter/н-01.tsv": {
+      "bytes": 179924,
+      "sha256": "4001eeb81d3c27c5e82d96a6478cb1902ce3ef614a3ba2c876348db193619dd7"
+    },
+    "data/lexicon/by-letter/н-02.jsonl": {
+      "bytes": 54107,
+      "sha256": "60ddbdd8c89cb75c95611105107905b1d30e83b645788c747c019855e51fe0c9"
+    },
+    "data/lexicon/by-letter/н-02.tsv": {
+      "bytes": 40832,
+      "sha256": "a3aa37d8d9297a58f1751e8f0ee8d2cc85fb2300cada75757b681fb1991a49e4"
+    },
+    "data/lexicon/by-letter/о.jsonl": {
+      "bytes": 44290,
+      "sha256": "cb0872f9138d86b36feeb45babd3d283159002201cf06a7c7ff58aa6fd71b323"
+    },
+    "data/lexicon/by-letter/о.tsv": {
+      "bytes": 30704,
+      "sha256": "59767cff7be5e01d2eb329a2f0e4abb3474590d529c04b4b1a203eb7e9c71ee8"
+    },
+    "data/lexicon/by-letter/п-01.jsonl": {
+      "bytes": 231602,
+      "sha256": "92f5fabcaf1b85ecc39d7e0d9a7f4ad5ff57f09ea13cc4b0b0a25bebe5c3e86d"
+    },
+    "data/lexicon/by-letter/п-01.tsv": {
+      "bytes": 179669,
+      "sha256": "d7de1ac5731ca1f2acfeac0a3c758f31b7aaad8d79be4cd57599998e9790de17"
+    },
+    "data/lexicon/by-letter/п-02.jsonl": {
+      "bytes": 233951,
+      "sha256": "bfff3f5a5f8d9bec6f6252b5f6570d2d054099b5aaa120dffb929b897d982dae"
+    },
+    "data/lexicon/by-letter/п-02.tsv": {
+      "bytes": 179653,
+      "sha256": "a5db8e7a3d6d69895ca20490da2a0e440b20c555f1ff5ced377203a5e00b14f4"
+    },
+    "data/lexicon/by-letter/п-03.jsonl": {
+      "bytes": 230563,
+      "sha256": "6ee69b9980c57ff4d94928933aa2ce1a981e1b3f6954837467832a2243cb85cb"
+    },
+    "data/lexicon/by-letter/п-03.tsv": {
+      "bytes": 179804,
+      "sha256": "476214d92c784df1231b8d89a1ca09007a9158bad3aebf8fc4c404e32497396b"
+    },
+    "data/lexicon/by-letter/п-04.jsonl": {
+      "bytes": 231754,
+      "sha256": "aa6d56b5fdfef14643c879f0c29480e71d4d3ad7c5416be84249a8f82e73de83"
+    },
+    "data/lexicon/by-letter/п-04.tsv": {
+      "bytes": 179577,
+      "sha256": "66f51fe8e25ab1311b9582874c29960236bce81b5c2519b438c3abb2ea2e08f1"
+    },
+    "data/lexicon/by-letter/п-05.jsonl": {
+      "bytes": 187409,
+      "sha256": "acb6bcef6a91cb9420aef110cd24fb4c5b3f86c2ba59cdecb5dfd0797e2f2e5c"
+    },
+    "data/lexicon/by-letter/п-05.tsv": {
+      "bytes": 144865,
+      "sha256": "65e4e2bcd959edb1ba54ce070739ba81c6994e786a7a1ae488a4b408200274f4"
+    },
+    "data/lexicon/by-letter/р.jsonl": {
+      "bytes": 12706,
+      "sha256": "a506d9634c4980cabaef54643f83ad33ae3f754f142cb0f11cd78628017336d9"
+    },
+    "data/lexicon/by-letter/р.tsv": {
+      "bytes": 8496,
+      "sha256": "6b42b96b994272c841ae9e438d127446f3718f493b06ea7bcf3ee2355ce52ccd"
+    },
+    "data/lexicon/by-letter/с-01.jsonl": {
+      "bytes": 233032,
+      "sha256": "5efb9ff509e3ddf9bd5ab9bcf05b6905a46685f6195f622934208c93b453b142"
+    },
+    "data/lexicon/by-letter/с-01.tsv": {
+      "bytes": 179773,
+      "sha256": "b62583461e3ff005c405a9c161a240c4c95cfe7ed92b1ea7643f0496d4d1b9ca"
+    },
+    "data/lexicon/by-letter/с-02.jsonl": {
+      "bytes": 231056,
+      "sha256": "79f96143692ef55c7ee724728cdecf3d018c3fae17d8118da50ab8c7e4c3eea7"
+    },
+    "data/lexicon/by-letter/с-02.tsv": {
+      "bytes": 179938,
+      "sha256": "eb3904b6252c13f1118b8b5733f5ceca30c29e795e4ab812174b680b6940d58a"
+    },
+    "data/lexicon/by-letter/с-03.jsonl": {
+      "bytes": 232715,
+      "sha256": "a55f8426e447e242c85be28276fb4dd97e0167668daf0999e225c6b944526849"
+    },
+    "data/lexicon/by-letter/с-03.tsv": {
+      "bytes": 179843,
+      "sha256": "7f5049a13b703af19506ab0801310764ff4475045ee8df9ed81f18969afdacea"
+    },
+    "data/lexicon/by-letter/с-04.jsonl": {
+      "bytes": 145133,
+      "sha256": "b7bc60abf89dc6d65a4cd787a24d7dde91a129a48368cf79fa1befcd126314ad"
+    },
+    "data/lexicon/by-letter/с-04.tsv": {
+      "bytes": 112006,
+      "sha256": "c6b11bf66bc4bbbdd93158e2a4308b0038069c8c73ff9d63fd188834437cb004"
+    },
+    "data/lexicon/by-letter/т-01.jsonl": {
+      "bytes": 230288,
+      "sha256": "ea2bb3564a8c88964ae926f64bb9d84793ac40fd1bafd6903fc3c8383fcf8431"
+    },
+    "data/lexicon/by-letter/т-01.tsv": {
+      "bytes": 179621,
+      "sha256": "5c8ebfde6cc5cea0e35a64753478ca67971bbee87b59f885458f7998c623df14"
+    },
+    "data/lexicon/by-letter/т-02.jsonl": {
+      "bytes": 229708,
+      "sha256": "d3c372808190910fdfd47f18a134a4e7c404d9a21ccb673b9318cb61a53d150c"
+    },
+    "data/lexicon/by-letter/т-02.tsv": {
+      "bytes": 179799,
+      "sha256": "faad1026ca670b24efbe441c75cf47a2315121131f97a995f55d6b9b4ee61f00"
+    },
+    "data/lexicon/by-letter/т-03.jsonl": {
+      "bytes": 101240,
+      "sha256": "9f3614090815c5411757234d4f2850195189164260e72dfefe68abea8559a248"
+    },
+    "data/lexicon/by-letter/т-03.tsv": {
+      "bytes": 79362,
+      "sha256": "f5485087f36030c610efea113bc7f0b990cc3ef7a7209ef20c27ac20aa1bd576"
+    },
+    "data/lexicon/by-letter/у-01.jsonl": {
+      "bytes": 232246,
+      "sha256": "5a34b7c32a41f57cdad75d9921e340fce024d98ac43b28847dc12d91bd615763"
+    },
+    "data/lexicon/by-letter/у-01.tsv": {
+      "bytes": 179929,
+      "sha256": "eb3639c551c353ca8082ab76ec7eceb2674b5355887ae7df40ab296cc16e00f0"
+    },
+    "data/lexicon/by-letter/у-02.jsonl": {
+      "bytes": 43839,
+      "sha256": "f26f9ded915b6f15b3b02110134fc5f9cf8ae794bb4da43e94f05f3e24b7331c"
+    },
+    "data/lexicon/by-letter/у-02.tsv": {
+      "bytes": 34009,
+      "sha256": "8e43a8d798719dd33ea9018fe1ebd83a523102303dbf7ef76b38d1f9d9c4f072"
+    },
+    "data/lexicon/by-letter/ф.jsonl": {
+      "bytes": 1435,
+      "sha256": "50883c2b4f5db1562c31c411606ae387e28485d65d71297fb0f14b6dc29fcdd7"
+    },
+    "data/lexicon/by-letter/ф.tsv": {
+      "bytes": 1007,
+      "sha256": "fa9078d89f790c73a6f05cb4d4a9b4e10150c99afdfd80509e0f456092c79411"
+    },
+    "data/lexicon/by-letter/х.jsonl": {
+      "bytes": 6925,
+      "sha256": "f43e4bdc5206bf0d2dd0ad584b1bc971f53e71338c80aff8fb22ba11feea1665"
+    },
+    "data/lexicon/by-letter/х.tsv": {
+      "bytes": 4730,
+      "sha256": "a70fd9e4ff683d45f1c1db5ef43501eaffac0b78f99ba618bf886b29e061f92f"
+    },
+    "data/lexicon/by-letter/ц.jsonl": {
+      "bytes": 1387,
+      "sha256": "69148ab7e382ce6c09198e9bc3ca2d6a98e269bfb3cf582873a85cffd0f5399d"
+    },
+    "data/lexicon/by-letter/ц.tsv": {
+      "bytes": 959,
+      "sha256": "1e3c8d6c27af4da07fcf099b55a0fb1acf7f12865a03d7810ebf11296a043ce3"
+    },
+    "data/lexicon/by-letter/ч.jsonl": {
+      "bytes": 7969,
+      "sha256": "6f6d5cc5f7dc6f9075a81016d8ebde2017ecafe4f0daedbcabe928c1104e9b76"
+    },
+    "data/lexicon/by-letter/ч.tsv": {
+      "bytes": 5299,
+      "sha256": "79794274bad6ba7df973f40c1e2e719439b626e73d2bcdaa9c5bbc7052febb82"
+    },
+    "data/lexicon/by-letter/ш.jsonl": {
+      "bytes": 13071,
+      "sha256": "53ac900eacac91a965e5e46ade3bdca9ab15d411d4a5492e0c59828f1c377c54"
+    },
+    "data/lexicon/by-letter/ш.tsv": {
+      "bytes": 8861,
+      "sha256": "9454ec255b11c75795c2ce5fe10b00d7563859bd91265fa850e73f016e740a24"
+    },
+    "data/lexicon/by-letter/э-01.jsonl": {
+      "bytes": 229790,
+      "sha256": "f87f72876bc3704b8c6a86b1aa291fc9f4f303edb31d71e767a06277bebf841c"
+    },
+    "data/lexicon/by-letter/э-01.tsv": {
+      "bytes": 179733,
+      "sha256": "f2b355b631ff577ec432e6b39bed69f412ede32ced689b7b1aa80019225f64aa"
+    },
+    "data/lexicon/by-letter/э-02.jsonl": {
+      "bytes": 40696,
+      "sha256": "1ed07213f1c7d935647a214f8d76c5841a9e6062ee2bdb7b635da61b2f44abd1"
+    },
+    "data/lexicon/by-letter/э-02.tsv": {
+      "bytes": 31468,
+      "sha256": "d2f6b31b0760bd37c4031a2d38369446b4219f2d4a4e52492f13dc8e5ca0fc90"
+    },
+    "data/lexicon/by-letter/я.jsonl": {
+      "bytes": 9431,
+      "sha256": "2589cb256efbb38f159807fbc5fb5ec823035464b8cde19fb6a0f357eba6964b"
+    },
+    "data/lexicon/by-letter/я.tsv": {
+      "bytes": 6452,
+      "sha256": "6f7c82983ec3dd228953eacad89773dcf9bca55f78cfa74ffe8967cf81756362"
     },
     "data/neologisms-source.txt": {
       "bytes": 9411,
@@ -92,8 +722,8 @@
       "sha256": "05f5a81c90b58c14b83b0fd63231dd28aca6fb2904e39349c6f14d98ce8b0500"
     },
     "docs/glossary-notes.md": {
-      "bytes": 703,
-      "sha256": "876ef19c9b6929d99da68cf8468b57be0a35f7b8db9ca889d7073cbb33cf1825"
+      "bytes": 717,
+      "sha256": "077453ea317c904ae049e0533c9af3ca46c6ae19fc2579bdc2dbfcb7bc4ed277"
     },
     "docs/grammar.md": {
       "bytes": 11649,
@@ -104,19 +734,66 @@
       "sha256": "3eb845ca484a68bf72907b6c4c62c0073b65da8c155eb6dc7ece57e14a488ec1"
     },
     "docs/phrasebook.md": {
-      "bytes": 425,
-      "sha256": "9d6fde363fb6890fd29f39eb311d512c35d3e2e7aefc4e9164e6f9a007890c10"
+      "bytes": 437,
+      "sha256": "6cc96176dffd03a53a1cc3e80a7bc81e267ff06945abbb782ba0215e005fe5e4"
     },
     "docs/translation.md": {
       "bytes": 1697,
       "sha256": "86905a2b89a3126556aee170c8561e227ba6703c775e777748d3aecd3f9df3e4"
     },
     "llms.txt": {
-      "bytes": 446,
-      "sha256": "1347cc92c3d3ae028dbc5ca6a61a1b4cebbe46a97e2ff329134a466a3e663894"
+      "bytes": 503,
+      "sha256": "600fb6864484cac939e813eaa052fee34055639e79cfa9127ddd755f8f240585"
     }
   },
-  "language_database_version": "1.0.2",
+  "language_database_version": "1.0.3",
+  "lexicon_shards": {
+    "data/lexicon/by-letter/а.tsv": 3,
+    "data/lexicon/by-letter/б.tsv": 36,
+    "data/lexicon/by-letter/в.tsv": 68,
+    "data/lexicon/by-letter/г-01.tsv": 444,
+    "data/lexicon/by-letter/г-02.tsv": 110,
+    "data/lexicon/by-letter/д-01.tsv": 447,
+    "data/lexicon/by-letter/д-02.tsv": 118,
+    "data/lexicon/by-letter/е.tsv": 3,
+    "data/lexicon/by-letter/ж.tsv": 13,
+    "data/lexicon/by-letter/з.tsv": 47,
+    "data/lexicon/by-letter/и.tsv": 12,
+    "data/lexicon/by-letter/к-01.tsv": 440,
+    "data/lexicon/by-letter/к-02.tsv": 428,
+    "data/lexicon/by-letter/к-03.tsv": 190,
+    "data/lexicon/by-letter/л-01.tsv": 429,
+    "data/lexicon/by-letter/л-02.tsv": 85,
+    "data/lexicon/by-letter/м-01.tsv": 417,
+    "data/lexicon/by-letter/м-02.tsv": 110,
+    "data/lexicon/by-letter/н-01.tsv": 454,
+    "data/lexicon/by-letter/н-02.tsv": 112,
+    "data/lexicon/by-letter/о.tsv": 115,
+    "data/lexicon/by-letter/п-01.tsv": 437,
+    "data/lexicon/by-letter/п-02.tsv": 457,
+    "data/lexicon/by-letter/п-03.tsv": 427,
+    "data/lexicon/by-letter/п-04.tsv": 439,
+    "data/lexicon/by-letter/п-05.tsv": 358,
+    "data/lexicon/by-letter/р.tsv": 36,
+    "data/lexicon/by-letter/с-01.tsv": 448,
+    "data/lexicon/by-letter/с-02.tsv": 430,
+    "data/lexicon/by-letter/с-03.tsv": 445,
+    "data/lexicon/by-letter/с-04.tsv": 279,
+    "data/lexicon/by-letter/т-01.tsv": 426,
+    "data/lexicon/by-letter/т-02.tsv": 420,
+    "data/lexicon/by-letter/т-03.tsv": 184,
+    "data/lexicon/by-letter/у-01.tsv": 440,
+    "data/lexicon/by-letter/у-02.tsv": 83,
+    "data/lexicon/by-letter/ф.tsv": 4,
+    "data/lexicon/by-letter/х.tsv": 19,
+    "data/lexicon/by-letter/ц.tsv": 4,
+    "data/lexicon/by-letter/ч.tsv": 23,
+    "data/lexicon/by-letter/ш.tsv": 36,
+    "data/lexicon/by-letter/э-01.tsv": 421,
+    "data/lexicon/by-letter/э-02.tsv": 78,
+    "data/lexicon/by-letter/я.tsv": 25
+  },
+  "max_lexicon_tsv_bytes": 179992,
   "owner_provenance_statement": "Owner states source package was created jointly with ChatGPT and authorized this public push.",
   "project": "Yaldonian",
   "publication_status": "public_release_qa_texts_withheld",
@@ -296,5 +973,5 @@
     "D": 9501
   },
   "uncertain_count": 244,
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
