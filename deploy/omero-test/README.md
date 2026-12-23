@@ -18,7 +18,7 @@ The public chat is the site homepage and is separate from Open WebUI. It rate li
 
 News uses only RSS/Atom URLs explicitly configured in `NEWS_FEED_URLS`, separated by semicolons. Leave it empty until the source's terms permit automated processing and public summaries. Reuters/LSEG content needs the relevant license and rights; no Reuters feed is bundled or scraped. Users can still submit a public article URL directly for reading or translation. Paywalls are not bypassed.
 
-The translation endpoint accepts `text`, optional `source_language` (`Russian`, `English`, `German`, `Yaldonian`, or `auto`), `target_language` (defaults to `Yaldonian`), `mode` (`strict` or `creative`), `register`, and `model` (`starpon-qwen4` or `starpon-qwen3`). It returns a `translation` string with the resolved language and model. Open WebUI signup remains disabled and its UI is not routed through the public vhost.
+The translation endpoint accepts `text`, optional `context` (disambiguation only, not translated), `source_language` (`Russian`, `English`, `German`, `Yaldonian`, or `auto`), `target_language` (defaults to `Yaldonian`), `mode` (`strict`, `creative`, or `song`), `register`, and `model` (`starpon-qwen4` or `starpon-qwen3`). It returns a `translation` string with the resolved language and model. Open WebUI signup remains disabled and its UI is not routed through the public vhost.
 
 ## Prepare credentials
 
