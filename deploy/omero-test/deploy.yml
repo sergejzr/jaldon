@@ -1,0 +1,147 @@
+---
+- name: Deploy Yaldonian API and chat UI on omero-test
+  hosts: omero_test
+  become: true
+  gather_facts: true
+  serial: 1
+  vars:
+    app_root: /opt/starpon
+    app_dir: /opt/starpon/deploy/omero-test
+  pre_tasks:
+    - name: Verify target host and platform
+      ansible.builtin.assert:
+        that:
+          - ansible_hostname == 'omero-test'
+          - ansible_distribution == 'Ubuntu'
+          - ansible_distribution_major_version | int >= 24
+        fail_msg: "Refusing deployment outside reviewed omero-test host."
+    - name: Check local configuration and secret file
+      ansible.builtin.stat:
+        path: "{{ item }}"
+      delegate_to: localhost
+      become: false
+      loop:
+        - "{{ starpon_repo_root }}/deploy/omero-test/.env"
+      register: local_env
+    - name: Require local .env
+      ansible.builtin.assert:
+        that: local_env.results[0].stat.exists
+        fail_msg: "Create deploy/omero-test/.env from .env.example and fill secrets first."
+  tasks:
+    - name: Ensure Docker is enabled
+      ansible.builtin.systemd:
+        name: docker
+        state: started
+        enabled: true
+    - name: Create restricted application directory
+      ansible.builtin.file:
+        path: "{{ app_root }}"
+        state: directory
+        owner: root
+        group: root
+        mode: "0750"
+    - name: Sync public project files
+      ansible.posix.synchronize:
+        src: "{{ starpon_repo_root }}/"
+        dest: /home/hrzuser/starpon-stage/
+        archive: true
+        delete: false
+        rsync_opts:
+          - --exclude=.git/
+          - --exclude=.private-import/
+          - --exclude=deploy/omero-test/.env
+      delegate_to: localhost
+      become: false
+    - name: Copy staged project into protected installation directory
+      ansible.builtin.command:
+        cmd: "rsync -a --exclude=.git/ --exclude=.private-import/ /home/hrzuser/starpon-stage/ {{ app_root }}/"
+      register: stage_copy
+      changed_when: stage_copy.stdout != '' or stage_copy.stderr != ''
+    - name: Install protected runtime environment
+      ansible.builtin.copy:
+        src: "{{ starpon_repo_root }}/deploy/omero-test/.env"
+        dest: "{{ app_dir }}/.env"
+        owner: root
+        group: root
+        mode: "0600"
+      no_log: true
+    - name: Ensure Apache proxy modules are enabled
+      ansible.builtin.command: "a2enmod {{ item }}"
+      loop: [ssl, proxy, proxy_http, proxy_wstunnel, headers, rewrite]
+      register: module_result
+      changed_when: "'already enabled' not in module_result.stdout"
+    - name: Install dedicated jachat certificate when absent
+      ansible.builtin.command:
+        cmd: >-
+          openssl req -x509 -nodes -days 825 -newkey rsa:3072
+          -keyout /etc/ssl/private/jachat-selfsigned.key
+          -out /etc/ssl/certs/jachat-selfsigned.crt
+          -subj /CN=jachat.kiwis.hrz.uni-bonn.de
+          -addext subjectAltName=DNS:jachat.kiwis.hrz.uni-bonn.de
+          -addext basicConstraints=critical,CA:FALSE
+          -addext keyUsage=critical,digitalSignature,keyEncipherment
+      args:
+        creates: /etc/ssl/certs/jachat-selfsigned.crt
+      no_log: true
+    - name: Secure certificate key permissions
+      ansible.builtin.file:
+        path: /etc/ssl/private/jachat-selfsigned.key
+        owner: root
+        group: root
+        mode: "0600"
+    - name: Install Apache vhost
+      ansible.builtin.copy:
+        src: "{{ starpon_repo_root }}/deploy/omero-test/apache-jachat.conf"
+        dest: /etc/apache2/sites-available/jachat.conf
+        owner: root
+        group: root
+        mode: "0644"
+    - name: Enable jachat vhost
+      ansible.builtin.command: a2ensite jachat.conf
+      register: site_result
+      changed_when: "'already enabled' not in site_result.stdout"
+    - name: Validate Apache configuration
+      ansible.builtin.command: apache2ctl configtest
+      changed_when: false
+    - name: Start stack
+      ansible.builtin.shell:
+        cmd: docker compose build api && docker compose up -d
+        chdir: "{{ app_dir }}"
+      register: compose_up
+      changed_when: true
+    - name: Install resumable overnight dictionary indexing service
+      ansible.builtin.copy:
+        dest: /etc/systemd/system/starpon-index.service
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          [Unit]
+          Description=Resume Yaldonian public lexicon embedding index
+          Requires=docker.service
+          After=docker.service
+          [Service]
+          Type=simple
+          WorkingDirectory=/opt/starpon/deploy/omero-test
+          ExecStart=/usr/bin/docker compose run --rm api python -m app.ingest
+          Restart=on-failure
+          RestartSec=60
+          TimeoutStartSec=infinity
+          StandardOutput=journal
+          StandardError=journal
+          [Install]
+          WantedBy=multi-user.target
+      register: index_unit
+    - name: Reload systemd unit definitions when changed
+      ansible.builtin.systemd:
+        daemon_reload: true
+      when: index_unit.changed
+    - name: Start overnight indexing job
+      ansible.builtin.systemd:
+        name: starpon-index.service
+        state: started
+        enabled: false
+    - name: Reload Apache
+      ansible.builtin.systemd:
+        name: apache2
+        state: reloaded

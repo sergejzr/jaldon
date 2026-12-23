@@ -1,0 +1,71 @@
+name: starpon-chat
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: starpon
+      POSTGRES_USER: starpon
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - starpon-db:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/10-starpon.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U starpon -d starpon"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks: [private]
+
+  api:
+    build:
+      context: ../..
+      dockerfile: deploy/omero-test/Dockerfile
+    image: starpon-api:local
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://starpon:${POSTGRES_PASSWORD}@db:5432/starpon
+      STAR_API_KEY: ${STAR_API_KEY:?Set STAR_API_KEY in .env}
+      QWEN4_CHAT_COMPLETIONS_URL: ${QWEN4_CHAT_COMPLETIONS_URL:?Set QWEN4_CHAT_COMPLETIONS_URL in .env}
+      QWEN4_MODEL: ${QWEN4_MODEL:?Set QWEN4_MODEL in .env}
+      QWEN4_PUBLIC_MODEL: ${QWEN4_PUBLIC_MODEL:-starpon-qwen4}
+      QWEN4_ENABLE_THINKING: ${QWEN4_ENABLE_THINKING:-false}
+      QWEN4_API_KEY: ${OPENWEBUI_API_KEY:?Set OPENWEBUI_API_KEY in .env}
+      QWEN3_BASE_URL: ${QWEN3_BASE_URL:?Set QWEN3_BASE_URL in .env}
+      QWEN3_MODEL: ${QWEN3_MODEL:?Set QWEN3_MODEL in .env}
+      QWEN3_PUBLIC_MODEL: ${QWEN3_PUBLIC_MODEL:-starpon-qwen3}
+      QWEN3_API_KEY: ${QWEN3_API_KEY:-}
+      EMBEDDING_URL: ${EMBEDDING_URL:?Set EMBEDDING_URL in .env}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:?Set EMBEDDING_MODEL in .env}
+      EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+    ports:
+      - "127.0.0.1:18082:8000"
+    networks: [private]
+
+  chat:
+    image: ${OPENWEBUI_IMAGE:?Set OPENWEBUI_IMAGE to a reviewed version tag or digest}
+    restart: unless-stopped
+    depends_on: [api]
+    environment:
+      WEBUI_URL: https://jachat.kiwis.hrz.uni-bonn.de
+      WEBUI_SECRET_KEY: ${WEBUI_SECRET_KEY:?Set WEBUI_SECRET_KEY in .env}
+      OPENAI_API_BASE_URL: http://api:8000/v1
+      OPENAI_API_KEY: ${STAR_API_KEY}
+      ENABLE_SIGNUP: ${OPENWEBUI_ENABLE_SIGNUP:-false}
+      DEFAULT_MODELS: ${QWEN4_PUBLIC_MODEL:-starpon-qwen4}
+    volumes:
+      - starpon-webui:/app/backend/data
+    ports:
+      - "127.0.0.1:13002:8080"
+    networks: [private]
+
+volumes:
+  starpon-db:
+  starpon-webui:
+
+networks:
+  private:
+    driver: bridge

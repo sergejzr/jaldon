@@ -9,27 +9,6 @@
       "use": "local quality-check source only"
     },
     {
-      "id": "N01",
-      "text_included": false,
-      "title": "Красопыздья и происхождение языков",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N02",
-      "text_included": false,
-      "title": "Синхрочлюпие, эстрада, археология",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N03",
-      "text_included": false,
-      "title": "Пниснадрючка и Наебанк",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
       "id": "S02",
       "text_included": false,
       "title": "Вафляночка",
@@ -58,23 +37,9 @@
       "use": "local quality-check source only"
     },
     {
-      "id": "N04",
-      "text_included": false,
-      "title": "Шмызде Пызде и шмур допуст",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N05",
-      "text_included": false,
-      "title": "Долбожинки, свиношмары, красопызницы",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
       "id": "S06",
       "text_included": false,
-      "title": "Я прощелья прасю",
+      "title": "Я прощелья прасю — две редакции",
       "type": "song",
       "use": "local quality-check source only"
     },
@@ -88,7 +53,7 @@
     {
       "id": "S08",
       "text_included": false,
-      "title": "Пожалей ватруньку",
+      "title": "Призда без высянки",
       "type": "song",
       "use": "local quality-check source only"
     },
@@ -107,16 +72,128 @@
       "use": "local quality-check source only"
     },
     {
+      "id": "S11",
+      "text_included": false,
+      "title": "Кобылярва",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S12",
+      "text_included": false,
+      "title": "Ромыга и Джульёбка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S13",
+      "text_included": false,
+      "title": "Прысоска",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S14",
+      "text_included": false,
+      "title": "Жестокая Залузга",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S15",
+      "text_included": false,
+      "title": "Очканостра",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S16",
+      "text_included": false,
+      "title": "Суй до конца",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S17",
+      "text_included": false,
+      "title": "Я наструю в рукли твои",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S18",
+      "text_included": false,
+      "title": "Ебырка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S19",
+      "text_included": false,
+      "title": "Я тебя отведу на заре",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S20",
+      "text_included": false,
+      "title": "Прыблудка юносты моей",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N01",
+      "text_included": false,
+      "title": "Красопыздья и происхождение языков",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N02",
+      "text_included": false,
+      "title": "Спорт, эстрада и археология",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N03",
+      "text_included": false,
+      "title": "Международный концерт и банковское дело",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N04",
+      "text_included": false,
+      "title": "Шмызде Пызде и шмур допуст",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N05",
+      "text_included": false,
+      "title": "Долбожинки, свиноводство и конкурс красоты",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N06",
+      "text_included": false,
+      "title": "Новый выпуск о Фабрюхе (заголовок не указан)",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
       "id": "F01",
       "text_included": false,
-      "title": "Разрозненные строки и имена",
+      "title": "Названия, имена и отдельные строки",
       "type": "fragment",
       "use": "local quality-check source only"
     },
     {
       "id": "F02",
       "text_included": false,
-      "title": "Разрозненные строки",
+      "title": "Два отдельных выражения",
       "type": "fragment",
       "use": "local quality-check source only"
     }
@@ -182,6 +259,12 @@
       "bytes": 4455,
       "original_filename": "README_DE.txt",
       "sha256": "e93f9aa68e8f573624839085ebb406235be21cf89f3f72e5f300f24fa8d8ed2f"
+    },
+    "Yaldonian_Corpus_2026-12-13": {
+      "bytes": 38299,
+      "original_filename": "Yaldonian_Corpus_2026-12-13.txt",
+      "sha256": "608044787a35977481db819db7d38db937830dc150fbdc3986b9903446518187",
+      "use": "local quality-check source only; text is excluded from the public package"
     }
   }
 }

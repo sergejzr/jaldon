@@ -1,0 +1,32 @@
+# Starpon / Yaldonian service on `omero-test`
+
+The Compose stack contains a FastAPI OpenAI-compatible API, PostgreSQL with pgvector, and Open WebUI. Only Apache-facing loopback ports are published; PostgreSQL has no host port. Qwen4 chat uses the existing OpenWebUI test API, Qwen3 chat uses Marvin, and Qwen3-Embedding supplies retrieval vectors. The server does not host model weights.
+
+## Endpoints
+
+- Chat UI: `https://jachat.kiwis.hrz.uni-bonn.de/`
+- API: `https://jachat.kiwis.hrz.uni-bonn.de/v1/`
+- API models: `GET /v1/models`; chat: `POST /v1/chat/completions`; translation: `POST /v1/translate`; embeddings: `POST /v1/embeddings`
+- Health: `/health`
+
+The translation endpoint accepts `text`, optional `source_language` (`Russian`, `English`, `German`, `Yaldonian`, or `auto`), `target_language` (defaults to `Yaldonian`), `mode` (`strict` or `creative`), `register`, and `model` (`starpon-qwen4` or `starpon-qwen3`). It returns a `translation` string with the resolved language and model. The first user created in Open WebUI becomes administrator. Public signup is disabled. Share the site only after an administrator account is created and reviewed.
+
+## Prepare credentials
+
+Copy `.env.example` to `.env`; set random passwords and the existing OpenWebUI API key from the authorized secret store. Never put secrets in Git or command arguments. Keep `.env` mode `0600`. The configuration example contains no real keys. `OPENWEBUI_IMAGE` is pinned to a release tag and should be upgraded deliberately.
+
+## TLS and DNS
+
+`apache-jachat.conf` creates a dedicated vhost and uses a self-signed certificate with the hostname SAN. Browsers will warn until the certificate is trusted. For public access without that warning, install an HRZ-approved certificate covering `jachat.kiwis.hrz.uni-bonn.de` before opening access. The alias can be configured before DNS becomes active; external access begins when DNS resolves to `omero-test` and the certificate is accepted.
+
+## Importing language data
+
+The Ansible deployment starts `starpon-index.service` after the API and database. It imports only public lexicon/expression shards and embeds in small batches; QA source texts are excluded. The job resumes after failure by skipping rows that already have embeddings. Monitor it with `journalctl -u starpon-index.service -f`; check status with `systemctl status starpon-index.service`.
+
+## Access procedure
+
+Use the existing HRZ central helper in `/home/szerr/projects/marvin/ansible-user-control` as documented by `znunykb/ansible/README.md`: SSH as `hrzuser`, then Ansible `su_sudo` as `ansible-deploy`. `start.sh` selects the host and enables a temporary sudo window; `ansible-deploy-access.sh` reports or revokes the window. The deploy script leaves the window active so installation and long index setup can be completed; revoke it explicitly after all work is done. This package does not bootstrap accounts or enable sudo automatically.
+
+## Operational limits
+
+The host had about 20 GB free disk in the read-only inspection. PostgreSQL vectors for all language records and Open WebUI chat data will grow; monitor storage. Qwen4 remains on the existing remote endpoint. Back up the `starpon-db` and `starpon-webui` volumes before upgrades.

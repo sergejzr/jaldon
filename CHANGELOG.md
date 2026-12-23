@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5
+
+- Updated private corpus QA metadata for the expanded song set and sixth news item.
+- Added explicit Russian, English, and German translation directions and semantic-pivot guidance.
+- Made comic intent the tie-breaker for genuine linguistic ambiguities.
+
+
 ## 1.0.4
 
 - Made the owner-provided opening and closing lines mandatory for complete news texts.

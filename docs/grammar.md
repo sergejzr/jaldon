@@ -2,7 +2,7 @@
 
 Yaldonian is an evolving artificial Slavic language associated with Jaldoň (Ялдонь), a fictional country. It is intended for ordinary conversation, narrative, news, songs, and technical or official writing. It is not presented as a historical natural language. The language was created by Jorundo with ChatGPT.
 
-This grammar has two layers. **Observed forms** describe the private QA corpus and are marked A/B/C in the lexicon. **Standard rules** define a consistent way to write new material. Those rules are the current project norm for new writing; they do not retroactively claim that every rule appears in the corpus. Preserve corpus variants when quoting them. New words and expressions are marked D.
+This grammar has two layers. **Observed forms** describe the private QA corpus and are marked A/B/C in the lexicon. **Standard rules** define a consistent way to write new material. Those rules are the current project norm for new writing; they do not retroactively claim that every rule appears in the corpus. Preserve corpus variants when quoting them. New words and expressions are marked D. In conversation, “старпонский” refers to Yaldonian / Ялдонский язык. When a real ambiguity in the source leaves several readings possible, prefer the reading that preserves the author’s comic intention; retain established variants instead of regularizing away a joke.
 
 ## 1. Writing system
 
@@ -89,7 +89,7 @@ The corpus endings `-аэ/-уе` and `-ит/-ет` remain valid lexical variants
 
 Use subject–verb–object order as the neutral order. Questions use intonation, a question word, or the particle `ли`. Adjectives normally precede nouns. Negation precedes the verb or the constituent being negated. Use `да` for “and”; `як` for “as/like”; `коли` for “if/when”; `прэд` for “before”; `бэз` for “without”; `з` for “from”; and `у` for location. In new prose, `у` + prepositional marks location, while `у` + accusative marks direction; `з` takes genitive, `бэз` genitive, `прэд` instrumental, and `в купнэ с` instrumental. These government patterns regularize corpus variation for new writing.
 
-Poetic inversion is allowed in songs and stylized narrative. Keep ordinary word order in technical, professional, news, and official language. Use punctuation as in standard Cyrillic prose.
+Poetic inversion is allowed in songs and stylized narrative. Keep ordinary word order in technical, professional, news, and official language. Use punctuation as in standard Cyrillic prose. Comic compounds, deliberate register clashes, and double meanings are productive stylistic devices. Resolve a genuinely unclear form in favor of its plausible comic reading, while keeping names, quantities, events, and fixed quoted text unchanged.
 
 ## 7. Word formation
 
@@ -109,7 +109,7 @@ Diminutives and affectionate forms may use `-очка`, `-енька`, or `-юш
 - **Daily dialogue:** short, direct phrases; no automatic greeting in every reply.
 - **Professional/technical:** precise roles, tasks, procedures, and terms.
 - **Official:** restrained, unambiguous wording and stable formulae.
-- **Creative:** D forms are allowed; identify newly coined forms when that distinction matters.
+- **Creative:** D forms are allowed; identify newly coined forms when that distinction matters. Preserve the joke and its target; do not normalize an intentional mismatch into ordinary prose.
 
 ## 9. Evidence status and QA boundary
 

@@ -15,8 +15,25 @@
     "docs/grammar.md",
     "docs/orthography.md",
     "docs/translation.md",
+    "docs/translator.md",
+    "docs/corpus-review.md",
     "docs/phrasebook.md",
     "docs/glossary-notes.md",
+    "deploy/omero-test/README.md",
+    "deploy/omero-test/compose.yaml",
+    "deploy/omero-test/Dockerfile",
+    "deploy/omero-test/init.sql",
+    "deploy/omero-test/requirements.txt",
+    "deploy/omero-test/.env.example",
+    "deploy/omero-test/.gitignore",
+    "deploy/omero-test/apache-jachat.conf",
+    "deploy/omero-test/deploy.yml",
+    "deploy/omero-test/inventory.ini",
+    "deploy/omero-test/ansible.cfg",
+    "deploy/omero-test/deploy.sh",
+    "deploy/omero-test/app/__init__.py",
+    "deploy/omero-test/app/main.py",
+    "deploy/omero-test/app/ingest.py",
     "data/lexicon/README.md",
     "data/expressions/README.md",
     "data/expressions/by-topic/craft.jsonl",
@@ -178,24 +195,24 @@
       "sha256": "58e017df8e2013ffcaae01c87aacae10b5506a94c00e718d63d11dc6d9d575c4"
     },
     "CHANGELOG.md": {
-      "bytes": 947,
-      "sha256": "170a0c8b6f4efee010810471b5d71fe89af92e8a8701b72c82bc83e54dfb84f9"
+      "bytes": 1213,
+      "sha256": "b04c6e79b6adb9125054c910a2289f4ab070dad805440b061413bd929d45483f"
     },
     "CONTRIBUTING.md": {
       "bytes": 1459,
       "sha256": "9e547cc6d5114c55a57ed21db0da8a0859b4e8a592118c7c2b60c08987086ad6"
     },
     "README.md": {
-      "bytes": 5518,
-      "sha256": "84bbb8b1173cef38b5380d32193e04a356ad2192278fb9537650f9e2a6ec92de"
+      "bytes": 6962,
+      "sha256": "8df17a3a1c7a1b03bea8720e20edf051c5daa6398c0e2c5dce4024060a9a13cf"
     },
     "RIGHTS.md": {
       "bytes": 1377,
       "sha256": "8c97d0e72286696d092616d8c6e7168233ebce1d03770e947b25733d1a80c2df"
     },
     "YALDONIAN.md": {
-      "bytes": 24545,
-      "sha256": "b5154d7653ef2b07bf6d73f430b402a634a420d917180b44abfc6d7455c17c12"
+      "bytes": 26539,
+      "sha256": "1218bd5e2ab249b811a0193137e182bb1ae68b1f09e9e0feccc8fc482b8a6dc9"
     },
     "data/expressions/README.md": {
       "bytes": 1799,
@@ -706,28 +723,92 @@
       "sha256": "93f18f0a48ca519e8d684ffef11d8608112a6b8c01ceb09104028d1238268fb9"
     },
     "data/source_checksums.json": {
-      "bytes": 1723,
-      "sha256": "d5eb540990c2ee7367dad99b267d0996654a1db22ffee4e3fe5242908736abb6"
+      "bytes": 1876,
+      "sha256": "b1525ba0bf87a0040f2e0edd5f1caaeaa730c272ee5fe606136e060c9a6a6b29"
     },
     "data/sources.json": {
-      "bytes": 5629,
-      "sha256": "5b063c2f0b913870d03584515040ef76d51d44c407d4a82678d62ff1ce32e16f"
+      "bytes": 8010,
+      "sha256": "04137023521a79be4467e314db4d7e3252e9278fe0de9d08a05f37d5ced5e494"
     },
     "data/uncertain.tsv": {
       "bytes": 15828,
       "sha256": "cf9332c61542430d7b49c63aa6fa86db52399e2c1f300928139ee371bb3af6e6"
     },
     "data/wordform-index.txt": {
-      "bytes": 29568,
-      "sha256": "05f5a81c90b58c14b83b0fd63231dd28aca6fb2904e39349c6f14d98ce8b0500"
+      "bytes": 83355,
+      "sha256": "ed82781894cb1608852c4336a078532a5449448608245d3192edf2e7951799c0"
+    },
+    "deploy/omero-test/.env.example": {
+      "bytes": 849,
+      "sha256": "e1963124db320cab4521e13c54674d5b0881ff91d700193c3fcb05a309e0747c"
+    },
+    "deploy/omero-test/.gitignore": {
+      "bytes": 17,
+      "sha256": "11f91b61f24abfabe4c4dbb218fe6348d0f0baffa0f27e397276c9668606546e"
+    },
+    "deploy/omero-test/Dockerfile": {
+      "bytes": 596,
+      "sha256": "c6f22fa46dccc4cebeae1c8f006a47a441dc75fdbe2776c1a92d4abb4c33b504"
+    },
+    "deploy/omero-test/README.md": {
+      "bytes": 3243,
+      "sha256": "7c8e03096ccef976565ce95fbc750b8ee5cf70d4a5d5542b5db6a33e8a8d5130"
+    },
+    "deploy/omero-test/ansible.cfg": {
+      "bytes": 483,
+      "sha256": "7cd363c4dca5a1b95a582c91b3553ed565aa1fd5ac50202e8d796197618d5708"
+    },
+    "deploy/omero-test/apache-jachat.conf": {
+      "bytes": 913,
+      "sha256": "84d00f864515034e6cfa3287f077bb8609b4be879ce58c54e886db7cedd6d4a5"
+    },
+    "deploy/omero-test/app/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "deploy/omero-test/app/ingest.py": {
+      "bytes": 3004,
+      "sha256": "f2e185c388ba772d3dc98cfd4c786d7361ab5dcb497f04b3ad59443f341e9aa9"
+    },
+    "deploy/omero-test/app/main.py": {
+      "bytes": 7713,
+      "sha256": "5ee908163a11343008ffedee45704ea3f10211f7f16b9f9a0a53730f3de5824f"
+    },
+    "deploy/omero-test/compose.yaml": {
+      "bytes": 2420,
+      "sha256": "cdf8ae0c8b7985f00ce0fafc5bce5fee4ba98d630747b8404ebd625761ab9b8e"
+    },
+    "deploy/omero-test/deploy.sh": {
+      "bytes": 770,
+      "sha256": "123a1d92d11b9532ef0bd5bc0999504bfae898e3800b545c035ad34d06073478"
+    },
+    "deploy/omero-test/deploy.yml": {
+      "bytes": 5286,
+      "sha256": "c3c84011c030f9fb74509fb22a7675f2efb93d2720a8db50da9ee69cb6d5365b"
+    },
+    "deploy/omero-test/init.sql": {
+      "bytes": 675,
+      "sha256": "ed50456c70fa3bb1f2ca2263994695fa2eac69336a0df8e3714ef4e831a89e35"
+    },
+    "deploy/omero-test/inventory.ini": {
+      "bytes": 317,
+      "sha256": "69b0193a65b7de2bf7071f789c25c1944bece93b4561254d7cb03fac7f5e8676"
+    },
+    "deploy/omero-test/requirements.txt": {
+      "bytes": 81,
+      "sha256": "8a981b9aa6fe24cb3b3f6ced46913f902268f0be54b02a001fa9dd7274f2a452"
+    },
+    "docs/corpus-review.md": {
+      "bytes": 2787,
+      "sha256": "30959d23f333d811dc8e3db46d67c8d48381e187088c113cbf997301c18ade3f"
     },
     "docs/glossary-notes.md": {
       "bytes": 717,
       "sha256": "077453ea317c904ae049e0533c9af3ca46c6ae19fc2579bdc2dbfcb7bc4ed277"
     },
     "docs/grammar.md": {
-      "bytes": 12042,
-      "sha256": "b6b265b891e89b11cd4c2d4f943cf7ff6bdd12b4b46f8217f1cb182dc1685712"
+      "bytes": 12684,
+      "sha256": "c004e6527621afd099ca9ecd054a5d411d6c10af362dda7293b0ea895688afeb"
     },
     "docs/orthography.md": {
       "bytes": 525,
@@ -738,15 +819,19 @@
       "sha256": "6cc96176dffd03a53a1cc3e80a7bc81e267ff06945abbb782ba0215e005fe5e4"
     },
     "docs/translation.md": {
-      "bytes": 2022,
-      "sha256": "4da3029e081c4c46d2c3b8beae339ce095cba7ba7e130d70744248f1d36dbba0"
+      "bytes": 3119,
+      "sha256": "604349fd199f53157e0a90a14b1ab47a13922cd0d3667504df9be608daf8a3b0"
+    },
+    "docs/translator.md": {
+      "bytes": 4758,
+      "sha256": "5d113a51ca753f6886e4b3e5baf1f8b957245b9c69e652712c1bcb228523876f"
     },
     "llms.txt": {
       "bytes": 503,
       "sha256": "600fb6864484cac939e813eaa052fee34055639e79cfa9127ddd755f8f240585"
     }
   },
-  "language_database_version": "1.0.4",
+  "language_database_version": "1.0.5",
   "lexicon_shards": {
     "data/lexicon/by-letter/а.tsv": 3,
     "data/lexicon/by-letter/б.tsv": 36,
@@ -808,27 +893,6 @@
       "use": "local quality-check source only"
     },
     {
-      "id": "N01",
-      "text_included": false,
-      "title": "Красопыздья и происхождение языков",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N02",
-      "text_included": false,
-      "title": "Синхрочлюпие, эстрада, археология",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N03",
-      "text_included": false,
-      "title": "Пниснадрючка и Наебанк",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
       "id": "S02",
       "text_included": false,
       "title": "Вафляночка",
@@ -857,23 +921,9 @@
       "use": "local quality-check source only"
     },
     {
-      "id": "N04",
-      "text_included": false,
-      "title": "Шмызде Пызде и шмур допуст",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
-      "id": "N05",
-      "text_included": false,
-      "title": "Долбожинки, свиношмары, красопызницы",
-      "type": "news",
-      "use": "local quality-check source only"
-    },
-    {
       "id": "S06",
       "text_included": false,
-      "title": "Я прощелья прасю",
+      "title": "Я прощелья прасю — две редакции",
       "type": "song",
       "use": "local quality-check source only"
     },
@@ -887,7 +937,7 @@
     {
       "id": "S08",
       "text_included": false,
-      "title": "Пожалей ватруньку",
+      "title": "Призда без высянки",
       "type": "song",
       "use": "local quality-check source only"
     },
@@ -906,16 +956,128 @@
       "use": "local quality-check source only"
     },
     {
+      "id": "S11",
+      "text_included": false,
+      "title": "Кобылярва",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S12",
+      "text_included": false,
+      "title": "Ромыга и Джульёбка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S13",
+      "text_included": false,
+      "title": "Прысоска",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S14",
+      "text_included": false,
+      "title": "Жестокая Залузга",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S15",
+      "text_included": false,
+      "title": "Очканостра",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S16",
+      "text_included": false,
+      "title": "Суй до конца",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S17",
+      "text_included": false,
+      "title": "Я наструю в рукли твои",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S18",
+      "text_included": false,
+      "title": "Ебырка",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S19",
+      "text_included": false,
+      "title": "Я тебя отведу на заре",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "S20",
+      "text_included": false,
+      "title": "Прыблудка юносты моей",
+      "type": "song",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N01",
+      "text_included": false,
+      "title": "Красопыздья и происхождение языков",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N02",
+      "text_included": false,
+      "title": "Спорт, эстрада и археология",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N03",
+      "text_included": false,
+      "title": "Международный концерт и банковское дело",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N04",
+      "text_included": false,
+      "title": "Шмызде Пызде и шмур допуст",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N05",
+      "text_included": false,
+      "title": "Долбожинки, свиноводство и конкурс красоты",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
+      "id": "N06",
+      "text_included": false,
+      "title": "Новый выпуск о Фабрюхе (заголовок не указан)",
+      "type": "news",
+      "use": "local quality-check source only"
+    },
+    {
       "id": "F01",
       "text_included": false,
-      "title": "Разрозненные строки и имена",
+      "title": "Названия, имена и отдельные строки",
       "type": "fragment",
       "use": "local quality-check source only"
     },
     {
       "id": "F02",
       "text_included": false,
-      "title": "Разрозненные строки",
+      "title": "Два отдельных выражения",
       "type": "fragment",
       "use": "local quality-check source only"
     }
@@ -964,6 +1126,10 @@
     "README_DE.txt": {
       "bytes": 4455,
       "sha256": "e93f9aa68e8f573624839085ebb406235be21cf89f3f72e5f300f24fa8d8ed2f"
+    },
+    "Yaldonian_Corpus_2026-12-13.txt": {
+      "bytes": 38299,
+      "sha256": "608044787a35977481db819db7d38db937830dc150fbdc3986b9903446518187"
     }
   },
   "status_counts": {
@@ -973,5 +1139,5 @@
     "D": 9501
   },
   "uncertain_count": 244,
-  "version": "1.0.4"
+  "version": "1.0.5"
 }

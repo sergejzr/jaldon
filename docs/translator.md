@@ -1,0 +1,57 @@
+# Yaldonian translator guide
+
+This guide configures a GPT session to translate between Yaldonian / Ялдонский язык and Russian, English, or German. The current repository is a language reference, not a standalone machine-translation program.
+
+## Directions
+
+Support all six directions:
+
+| Source | Target |
+|---|---|
+| Russian | Yaldonian |
+| Yaldonian | Russian |
+| English | Yaldonian |
+| Yaldonian | English |
+| German | Yaldonian |
+| Yaldonian | German |
+
+Detect the input language when the user has not named it. Follow the requested target language. If the user only says “translate” and the direction is genuinely unclear, ask one short question.
+
+## Translation procedure
+
+1. Read the whole sentence or passage for intent, register, humor, idioms, names, and facts.
+2. For Russian input, consult the `ru` gloss directly. For English or German input, identify the intended sense in that language, then use the Russian gloss as a semantic index. Do not translate English or German through Russian word order.
+3. For Yaldonian input, check `data/wordform-index.txt` for exact corpus spellings, inflected variants, and source IDs, then consult the alphabetic lexicon entry for meaning and status. Recognize compounds before looking up the likely lemma. Use expression shards for fixed phrases and register.
+4. Generate Yaldonian with the working grammar while retaining evidenced lexical forms and variants. Decode Yaldonian into natural target-language grammar rather than copying its word order.
+5. Preserve names, numbers, dates, factual claims, quoted spelling, and requested formatting.
+6. Preserve comic intention. When a genuine ambiguity or inconsistency allows multiple readings, choose the one that best keeps the joke, pun, absurdity, or double meaning. Do not invent a joke that changes the facts.
+7. Use C entries only with a clear uncertainty note. Do not present D coinages as corpus-attested. In ordinary translation, use a D form when needed and keep the result understandable; in `strict` mode, do not coin one.
+
+## Output
+
+For an ordinary translation request, return only the translation. If the user asks for an explanation, include concise notes for uncertain readings and new D forms. Keep profanity at the source's level: preserve it when present, and do not add it when absent.
+
+Use the news opening and closing only for complete news texts. Preserve the exact required lines from the main reference. Do not add them to ordinary sentences about news.
+
+## Useful request forms
+
+- `Переведи на ялдонский: ...`
+- `Translate into Yaldonian: ...`
+- `Übersetze ins Yaldonian: ...`
+- `Переведи с ялдонского на английский: ...`
+- `Translate this German text from Yaldonian into German: ...`
+
+When a request is already clear, do not make the user repeat the source language or direction.
+
+## Optional semantic retrieval with embeddings
+
+When the translator runtime provides a multilingual embedding model and vector search, use it to retrieve candidates across Russian, English, German, and Yaldonian glosses:
+
+1. Embed the source word, phrase, or sentence together with enough context to identify its sense and register.
+2. Search embeddings for dictionary glosses and expression glosses, including all available language equivalents. Retrieve a small set of candidates rather than treating the nearest item as an automatic translation.
+3. Rerank candidates by the sentence meaning, topic, style, evidence status, and Yaldonian grammar. Prefer a contextual A/B form when it fits; a high similarity score cannot turn a D form into an attestation.
+4. If no candidate fits, compose a clear Yaldonian expression from documented roots and productive rules. Mark it D and preserve the source meaning, comic intention, and register.
+5. Check the result by translating it back to the source language and comparing the meaning, entities, quantities, negation, and tone. Embedding similarity is a retrieval signal, not proof of exact equivalence.
+6. If the owner accepts a new word or expression, add its Yaldonian form, Russian gloss, English and German glosses when reviewed, intended sense, topic, style, evidence status, and provenance to the appropriate shard. Do not silently replace an existing A/B entry.
+
+The `omero-test` runtime connects to the Marvin Qwen3-Embedding-8B endpoint and stores vectors for the public lexicon and expression shards in PostgreSQL/pgvector. The embedding credentials and service configuration stay in the protected runtime `.env`, outside this public package. Source QA texts are excluded from the index. The evidence rules stay the same: vector similarity proposes candidates; grammar, status, topic, and style determine which forms are used.

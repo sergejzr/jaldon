@@ -44,6 +44,10 @@
     "README_DE.txt": {
       "bytes": 4455,
       "sha256": "e93f9aa68e8f573624839085ebb406235be21cf89f3f72e5f300f24fa8d8ed2f"
+    },
+    "Yaldonian_Corpus_2026-12-13.txt": {
+      "bytes": 38299,
+      "sha256": "608044787a35977481db819db7d38db937830dc150fbdc3986b9903446518187"
     }
   },
   "package_version": "StarponGPT_Sprachpaket_v1"
