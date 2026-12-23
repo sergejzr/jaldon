@@ -49,6 +49,7 @@ def read_link(url: str) -> dict:
     except Exception as exc: raise HTTPException(422, f"Could not read link: {type(exc).__name__}") from exc
 
 
+@app.get("/", include_in_schema=False)
 @app.get("/public/", include_in_schema=False)
 def public_page():
     return FileResponse("/app/app/public.html", media_type="text/html")

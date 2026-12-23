@@ -753,16 +753,16 @@
       "sha256": "c6f22fa46dccc4cebeae1c8f006a47a441dc75fdbe2776c1a92d4abb4c33b504"
     },
     "deploy/omero-test/README.md": {
-      "bytes": 4363,
-      "sha256": "847b5f68b877fdab7eaf107ea0ce382433b4973c4d6f6a5ae947cd60de086d8f"
+      "bytes": 4435,
+      "sha256": "827a175e84059a161e7821ca9da7d9d0b5e80554d618acf1a26fb9b71c40f9da"
     },
     "deploy/omero-test/ansible.cfg": {
       "bytes": 483,
       "sha256": "7cd363c4dca5a1b95a582c91b3553ed565aa1fd5ac50202e8d796197618d5708"
     },
     "deploy/omero-test/apache-jachat.conf": {
-      "bytes": 1066,
-      "sha256": "ac4d921a959195fc6360d93c36428b30aae0dc626eef5dfc5bde3195b3efe0bd"
+      "bytes": 1048,
+      "sha256": "56f6ab6b559e52a59f5346f36da48dda08c749b0e0cbbb1a72807e501cd06c20"
     },
     "deploy/omero-test/app/__init__.py": {
       "bytes": 0,
@@ -777,8 +777,8 @@
       "sha256": "18393bf11871c221f01585f7655a6057bfe12839948023c0213a59af1088346c"
     },
     "deploy/omero-test/app/main.py": {
-      "bytes": 13259,
-      "sha256": "ead40a8db3cc83fe7b54fd7e7d6ea2d57d124ce30101e7002f3c6e16256a40a1"
+      "bytes": 13298,
+      "sha256": "ff82a1ee93bbf655fb02520b8a4500f48a017162e9dd9baf760fe75b396fe142"
     },
     "deploy/omero-test/app/public.html": {
       "bytes": 5762,
