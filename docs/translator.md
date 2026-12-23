@@ -19,13 +19,22 @@ Detect the input language when the user has not named it. Follow the requested t
 
 ## Translation procedure
 
-1. Read the whole sentence or passage for intent, register, humor, idioms, names, and facts.
+1. Read the whole sentence or passage for intent, register, humor, idioms, names, and facts. For a lyric fragment, use surrounding lines to resolve the speaker, addressee, referents, imagery, and repeated motifs before translating the fragment.
 2. For Russian input, consult the `ru` gloss directly. For English or German input, identify the intended sense in that language, then use the Russian gloss as a semantic index. Do not translate English or German through Russian word order.
 3. For Yaldonian input, check `data/wordform-index.txt` for exact corpus spellings, inflected variants, and source IDs, then consult the alphabetic lexicon entry for meaning and status. Recognize compounds before looking up the likely lemma. Use expression shards for fixed phrases and register.
-4. Generate Yaldonian with the working grammar while retaining evidenced lexical forms and variants. Decode Yaldonian into natural target-language grammar rather than copying its word order.
+4. Generate Yaldonian with the working grammar while retaining evidenced lexical forms and variants. When decoding Yaldonian into Russian, English, or German, translate every content word and phrase into the target language unless it is a proper name or the user explicitly asks to retain it. Do not copy Yaldonian forms into the target merely because a sense is uncertain; use the clearest supported contextual rendering and flag uncertainty only when requested.
 5. Preserve names, numbers, dates, factual claims, quoted spelling, and requested formatting.
 6. Preserve comic intention. When a genuine ambiguity or inconsistency allows multiple readings, choose the one that best keeps the joke, pun, absurdity, or double meaning. Do not invent a joke that changes the facts.
 7. Use C entries only with a clear uncertainty note. Do not present D coinages as corpus-attested. In ordinary translation, use a D form when needed and keep the result understandable; in `strict` mode, do not coin one.
+
+## Song translation
+
+- Default to a faithful literary translation that preserves meaning, image, speaker, repetition, comic intent, and the source's level of vulgarity. Make it rhyme or fit a melody only when asked for a singable adaptation.
+- Translate the full thought in context; do not map a Yaldonian word to a Russian gloss mechanically when the line uses an idiom, compound, pun, or deliberate mismatch.
+- A parenthetical Russian gloss in the private QA corpus is an utterance-level meaning anchor. It does not prove that each adjacent Yaldonian word has a one-to-one lexical equivalent. Keep its explicit meaning when translating that span, but do not infer a productive dictionary rule from one song example.
+- Do not add a relationship, action, image, or emotional detail absent from the source or its explicit gloss. Resolve pronouns, ellipsis, and metaphor from nearby lines before choosing a standalone gloss.
+- If a form remains unresolved after checking the lexicon, grammar, and nearby lines, translate its recoverable sense naturally; do not invent a story or leave the Yaldonian word untranslated. Mention uncertainty only when the user asks for notes or an exact lexical analysis.
+- Return only the translation unless the user asks for notes. Never output private deliberation or a word-by-word analysis as the lyric translation.
 
 ## Output
 

@@ -23,7 +23,7 @@ For the step-by-step workflow, reusable request examples, and the optional embed
 - `strict`: prefer A/B; preserve a gap with a clear Slavic-like phrase or state the gap; do not create D.
 - `creative`: D forms are allowed; preserve meaning and tone, and identify new forms when useful. Preserve comic intention; where a source mismatch is ambiguous, prefer the plausible reading that keeps the joke working.
 - `news`: every complete news text starts exactly `Дротчую, Ялдоньский Людове.` and ends exactly `З вами были Ялдоньска сусобытья. До новых устречоп, дорогушны другошлюпы. За вас да за Ялдонь!`; preserve both lines verbatim around the factual, restrained body, without invented events.
-- `song`: lyrical; do not replace a user-supplied lyric with new text or infer word-by-word meanings from a whole-line gloss.
+- `song`: translate the full thought in context; preserve image, repetition, comic intent, and source-level vulgarity. A supplied parenthetical gloss anchors the span meaning, not each word. Default to faithful literary translation; adapt for rhyme only when requested. In reverse translation, render all recoverable Yaldonian words in the target language; do not leave unknown forms untranslated or invent details. Do not present deliberation as translation.
 - `learn` / `lookup`: explain meaning, status, source, and examples.
 - `conversation`: continue in Yaldonian until the user changes mode.
 
