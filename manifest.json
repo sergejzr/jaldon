@@ -777,8 +777,8 @@
       "sha256": "18393bf11871c221f01585f7655a6057bfe12839948023c0213a59af1088346c"
     },
     "deploy/omero-test/app/main.py": {
-      "bytes": 13986,
-      "sha256": "6e5c197902e804f8d467c01b7aef6d668644112bbc7089646236aa1fbc251a2e"
+      "bytes": 14706,
+      "sha256": "4e40fcdd833e36ffd4af7b4f41af3ce844805b694228e1f5103b92692cd33d7b"
     },
     "deploy/omero-test/app/public.html": {
       "bytes": 5870,
