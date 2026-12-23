@@ -4,8 +4,8 @@ The Compose stack contains a FastAPI OpenAI-compatible API, PostgreSQL with pgve
 
 ## Endpoints
 
-- Chat UI: `https://jachat.kiwis.hrz.uni-bonn.de/`
-- API: `https://jachat.kiwis.hrz.uni-bonn.de/v1/`
+- Chat UI: `https://jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de/`
+- API: `https://jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de/v1/`
 - API models: `GET /v1/models`; chat: `POST /v1/chat/completions`; translation: `POST /v1/translate`; embeddings: `POST /v1/embeddings`
 - Health: `/health`
 
@@ -17,7 +17,7 @@ Copy `.env.example` to `.env`; set random passwords and the existing OpenWebUI A
 
 ## TLS and DNS
 
-`apache-jachat.conf` creates a dedicated vhost and uses a self-signed certificate with the hostname SAN. Browsers will warn until the certificate is trusted. For public access without that warning, install an HRZ-approved certificate covering `jachat.kiwis.hrz.uni-bonn.de` before opening access. The alias can be configured before DNS becomes active; external access begins when DNS resolves to `omero-test` and the certificate is accepted.
+`apache-jachat.conf` creates a dedicated vhost and uses a self-signed certificate with the hostname SAN. Browsers will warn until the certificate is trusted. For public access without that warning, install an HRZ-approved certificate covering `jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de` before opening access. DNS currently resolves to `omero-test`.
 
 ## Importing language data
 
