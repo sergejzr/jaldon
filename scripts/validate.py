@@ -102,8 +102,10 @@ def main() -> None:
                 if source_id not in source_ids and not source_id.startswith("editorial:"):
                     fail(f"unresolved source ID {source_id} in {kind} row {i}")
     checksums = json.loads((ROOT / "data/source_checksums.json").read_text(encoding="utf-8"))["files"]
-    for relative, source_name in (("data/wordform-index.txt", "05_Index_korpusa.txt"),
-                                  ("data/neologisms-source.txt", "07_Additional_neologisms.txt")):
+    # The published wordform index is a generated derivative of the withheld
+    # source index, so its bytes must not equal the original source checksum.
+    # Its published bytes are checked against manifest.json below.
+    for relative, source_name in (("data/neologisms-source.txt", "07_Additional_neologisms.txt"),):
         if hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() != checksums[source_name]["sha256"]:
             fail(f"source was changed or wrong file copied: {relative}")
     if (ROOT / "data/corpus").exists():
