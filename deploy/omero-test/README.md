@@ -8,6 +8,15 @@ The Compose stack contains a FastAPI OpenAI-compatible API, PostgreSQL with pgve
 - API: `https://jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de/v1/`
 - API models: `GET /v1/models`; chat: `POST /v1/chat/completions`; translation: `POST /v1/translate`; embeddings: `POST /v1/embeddings`
 - Health: `/health`
+- Public chat without account: `/public/` (nickname only, conversation kept in browser memory)
+- Read and translate public links: chat accepts article URLs; authenticated API also provides `POST /v1/read-url` and `POST /v1/translate` with `url` instead of `text`.
+- News: `POST /public/news` for the public UI and authenticated `POST /v1/news/briefing` for API clients.
+
+## Public chat and news feeds
+
+The public chat is separate from Open WebUI. It rate limits requests per client IP and caps message size and link count. The chosen nickname is not used as an account identifier or forwarded as prompt context; no chat history is stored by this application. Messages and requested link contents are sent to the configured model provider to generate a response.
+
+News uses only RSS/Atom URLs explicitly configured in `NEWS_FEED_URLS`, separated by semicolons. Leave it empty until the source's terms permit automated processing and public summaries. Reuters/LSEG content needs the relevant license and rights; no Reuters feed is bundled or scraped. Users can still submit a public article URL directly for reading or translation. Paywalls are not bypassed.
 
 The translation endpoint accepts `text`, optional `source_language` (`Russian`, `English`, `German`, `Yaldonian`, or `auto`), `target_language` (defaults to `Yaldonian`), `mode` (`strict` or `creative`), `register`, and `model` (`starpon-qwen4` or `starpon-qwen3`). It returns a `translation` string with the resolved language and model. The first user created in Open WebUI becomes administrator. Public signup is disabled. Share the site only after an administrator account is created and reviewed.
 

@@ -41,6 +41,7 @@ services:
       EMBEDDING_URL: ${EMBEDDING_URL:?Set EMBEDDING_URL in .env}
       EMBEDDING_MODEL: ${EMBEDDING_MODEL:?Set EMBEDDING_MODEL in .env}
       EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+      NEWS_FEED_URLS: ${NEWS_FEED_URLS:-}
     ports:
       - "127.0.0.1:18082:8000"
     networks: [private]
