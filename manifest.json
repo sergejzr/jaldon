@@ -777,8 +777,8 @@
       "sha256": "18393bf11871c221f01585f7655a6057bfe12839948023c0213a59af1088346c"
     },
     "deploy/omero-test/app/main.py": {
-      "bytes": 14645,
-      "sha256": "1e52d42a5a6b34561b1ebef264d2bece874ce0647ba316021f66e4ecd37139e0"
+      "bytes": 17155,
+      "sha256": "264c508037e5692bd0f568eaa1e17f27abffb9abde0d096234dd3f7c771c6f8a"
     },
     "deploy/omero-test/app/public.html": {
       "bytes": 5870,
@@ -833,8 +833,8 @@
       "sha256": "390f8c1e68bd7053a83c8f52488b1ed845226f7b5352bb36b1eb6e76bc7ef3ab"
     },
     "docs/translator.md": {
-      "bytes": 6533,
-      "sha256": "30d217c8c2c2eac55e26d4646c17d36a578e2fa34fcfd7410161753bd436aa18"
+      "bytes": 6725,
+      "sha256": "f301098ebc25cfdcf2d04996e49522e3196ec7fd02fd280cddc112290f588992"
     },
     "llms.txt": {
       "bytes": 503,

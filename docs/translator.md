@@ -54,7 +54,7 @@ When a request is already clear, do not make the user repeat the source language
 
 ## Optional semantic retrieval with embeddings
 
-When the translator runtime provides a multilingual embedding model and vector search, use it to retrieve candidates across Russian, English, German, and Yaldonian glosses:
+When the translator runtime provides a multilingual embedding model and vector search, combine exact-form lookup with semantic retrieval across Russian, English, German, and Yaldonian glosses. Exact dictionary and expression matches take priority, especially for inflected lyric forms and compounds; embedding neighbors are additional candidates, not replacements:
 
 1. Embed the source word, phrase, or sentence together with enough context to identify its sense and register.
 2. Search embeddings for dictionary glosses and expression glosses, including all available language equivalents. Retrieve a small set of candidates rather than treating the nearest item as an automatic translation.

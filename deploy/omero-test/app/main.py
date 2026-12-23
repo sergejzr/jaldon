@@ -158,13 +158,42 @@ async def embed(text: str) -> list[float]:
 
 
 async def retrieve(text: str, limit: int = 12) -> list[dict[str, Any]]:
+    # Exact lookup complements embeddings: short lyric forms and compounds
+    # often have useful dictionary entries even when the sentence vector
+    # ranks unrelated topical records above them.
+    source_match = re.search(r"<<<SOURCE TEXT>>>\s*(.*?)\s*<<<END SOURCE TEXT>>>", text, flags=re.DOTALL | re.IGNORECASE)
+    lookup_text = source_match.group(1) if source_match else text
+    words = re.findall(r"[A-Za-zА-ЯЁа-яё]+", lookup_text.lower())[:80]
+    terms = set(words)
+    for size in range(2, 7):
+        terms.update(" ".join(words[i:i + size]) for i in range(max(0, len(words) - size + 1)))
+    exact: list[dict[str, Any]] = []
+    try:
+        with psycopg.connect(DB) as conn:
+            if terms:
+                rows = conn.execute(
+                    "SELECT kind,record_id,yal,ru,status,topic,style,note FROM language_entry "
+                    "WHERE lower(regexp_replace(yal, '[^[:alnum:]]+', ' ', 'g')) = ANY(%s) "
+                    "ORDER BY CASE status WHEN 'A' THEN 0 WHEN 'B' THEN 1 WHEN 'C' THEN 2 ELSE 3 END LIMIT 40",
+                    (list(terms),),
+                ).fetchall()
+                exact = [dict(zip(("kind", "id", "yal", "ru", "status", "topic", "style", "note"), row)) for row in rows]
+    except Exception as exc:
+        logger.warning("exact_lexicon_lookup_failed error_type=%s", type(exc).__name__)
     try:
         vector = await embed(text)
         with psycopg.connect(DB) as conn:
             rows = conn.execute("SELECT kind,record_id,yal,ru,status,topic,style,note FROM language_entry WHERE embedding IS NOT NULL ORDER BY embedding <=> %s::vector LIMIT %s", (vector, limit)).fetchall()
-        return [dict(zip(("kind", "id", "yal", "ru", "status", "topic", "style", "note"), row)) for row in rows]
+        semantic = [dict(zip(("kind", "id", "yal", "ru", "status", "topic", "style", "note"), row)) for row in rows]
+        merged = exact + semantic
+        seen = set(); result = []
+        for item in merged:
+            key = (item["kind"], item["id"])
+            if key not in seen:
+                seen.add(key); result.append(item)
+        return result
     except Exception:
-        return []
+        return exact
 
 
 @app.post("/v1/chat/completions")
@@ -186,6 +215,10 @@ async def chat(body: dict[str, Any], authorization: str | None = Header(default=
     user_text = "\n".join(str(m.get("content", "")) for m in msgs if m.get("role") == "user")
     records = await retrieve(user_text)
     context = "Yaldonian grammar and relevant lexicon records (JSON):\n" + json.dumps(records, ensure_ascii=False)
+    if re.search(r"(?:from|von|с)\s+yaldonian\s+(?:to|ins|на)\s+(?:russian|english|german|russisch|englisch|deutsch|русский|английский|немецкий)", user_text, flags=re.IGNORECASE) or re.search(r"translate the yaldonian .* into (?:natural )?(?:russian|english|german)", user_text, flags=re.IGNORECASE):
+        context += (
+            "\n\nREVERSE TRANSLATION: The target is not Yaldonian. Translate every recoverable Yaldonian content word and phrase into the requested target language; keep only proper names or explicitly requested quoted forms unchanged. Use exact A/B lexical matches before semantic neighbours. For C entries, use the surrounding phrase and context for the clearest target-language rendering instead of copying the source word. Do not invent extra details. Return only the requested translation unless notes are explicitly requested."
+        )
     forwarded = dict(body)
     if model in {os.getenv("QWEN4_PUBLIC_MODEL", "starpon-qwen4"), os.getenv("QWEN3_PUBLIC_MODEL", "starpon-qwen3")}:
         # Respect smaller caller budgets for concise chat, while allowing
