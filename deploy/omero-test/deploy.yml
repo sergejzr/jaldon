@@ -74,18 +74,18 @@
       ansible.builtin.command:
         cmd: >-
           openssl req -x509 -nodes -days 825 -newkey rsa:3072
-          -keyout /etc/ssl/private/jachat-selfsigned-v2.key
-          -out /etc/ssl/certs/jachat-selfsigned-v2.crt
-          -subj /CN=jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de
-          -addext subjectAltName=DNS:jachat.kiwis.uni-bonn.de.hrz.uni-bonn.de
+          -keyout /etc/ssl/private/jachat-selfsigned-v3.key
+          -out /etc/ssl/certs/jachat-selfsigned-v3.crt
+          -subj /CN=jachat.kiwis.hrz.uni-bonn.de
+          -addext subjectAltName=DNS:jachat.kiwis.hrz.uni-bonn.de
           -addext basicConstraints=critical,CA:FALSE
           -addext keyUsage=critical,digitalSignature,keyEncipherment
       args:
-        creates: /etc/ssl/certs/jachat-selfsigned-v2.crt
+        creates: /etc/ssl/certs/jachat-selfsigned-v3.crt
       no_log: true
     - name: Secure certificate key permissions
       ansible.builtin.file:
-        path: /etc/ssl/private/jachat-selfsigned-v2.key
+        path: /etc/ssl/private/jachat-selfsigned-v3.key
         owner: root
         group: root
         mode: "0600"
