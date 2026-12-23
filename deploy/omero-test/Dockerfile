@@ -5,6 +5,7 @@ COPY deploy/omero-test/requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir -r /app/requirements.txt
 COPY data/lexicon /app/data/lexicon
 COPY data/expressions /app/data/expressions
+COPY data/uncertain.tsv /app/data/uncertain.tsv
 COPY docs/grammar.md docs/translation.md docs/translator.md /app/docs/
 COPY deploy/omero-test/app /app/app
 RUN useradd --system --uid 10001 --create-home starpon && chown -R starpon:starpon /app

@@ -1,4 +1,5 @@
 """Import public lexicon/expression JSONL and build optional pgvector embeddings."""
+import csv
 import json
 import os
 from pathlib import Path
@@ -18,6 +19,23 @@ def records():
             for line in path.read_text(encoding="utf-8").splitlines():
                 obj = json.loads(line)
                 yield {"kind": "lexicon" if "lexicon" in str(folder) else "expression", "record_id": obj["id"], "yal": obj["yal"], "ru": obj.get("ru", ""), "status": obj.get("status", "D"), "sources": ",".join(obj.get("sources", [])), "topic": obj.get("topic", ""), "style": obj.get("style", ""), "note": obj.get("note", ""), "document": json.dumps(obj, ensure_ascii=False)}
+    uncertain_path = Path("/app/data/uncertain.tsv")
+    if uncertain_path.exists():
+        with uncertain_path.open(encoding="utf-8", newline="") as handle:
+            for index, obj in enumerate(csv.DictReader(handle, delimiter="\t"), 1):
+                document = {
+                    "id": f"uncertain-{index:04d}", "yal": obj["yal"],
+                    "ru": obj["ru_hypothesis"], "status": "C",
+                    "sources": [obj.get("sources", "")],
+                    "note": "Uncertain contextual hypothesis; not a confirmed word-for-word gloss.",
+                }
+                yield {
+                    "kind": "uncertain", "record_id": document["id"],
+                    "yal": document["yal"], "ru": document["ru"], "status": "C",
+                    "sources": document["sources"][0], "topic": "uncertain",
+                    "style": "uncertain", "note": document["note"],
+                    "document": json.dumps(document, ensure_ascii=False),
+                }
 
 
 def main():
