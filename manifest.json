@@ -733,8 +733,8 @@
       "sha256": "04137023521a79be4467e314db4d7e3252e9278fe0de9d08a05f37d5ced5e494"
     },
     "data/uncertain.tsv": {
-      "bytes": 15828,
-      "sha256": "cf9332c61542430d7b49c63aa6fa86db52399e2c1f300928139ee371bb3af6e6"
+      "bytes": 15905,
+      "sha256": "75f69dc734edccc476c3f55ff9e5b90d15a1f911b19e9623d16cc5f71dd058ad"
     },
     "data/wordform-index.txt": {
       "bytes": 83355,
@@ -833,8 +833,8 @@
       "sha256": "390f8c1e68bd7053a83c8f52488b1ed845226f7b5352bb36b1eb6e76bc7ef3ab"
     },
     "docs/translator.md": {
-      "bytes": 6883,
-      "sha256": "a514e80cf24f5a66061745f58c7a2633f6781a90647da851ef18d9edfcbf4c85"
+      "bytes": 7160,
+      "sha256": "409793fbc3583d178e576dc56302c2ea7b0de0938d1a01c51a1fcb8ab7826239"
     },
     "llms.txt": {
       "bytes": 503,
