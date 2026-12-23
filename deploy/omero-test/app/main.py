@@ -1,5 +1,6 @@
 """OpenAI-compatible Yaldonian API with lexicon retrieval and model routing."""
 import json
+import logging
 import os
 import re
 import time
@@ -15,6 +16,7 @@ from fastapi.responses import StreamingResponse, FileResponse
 from .link_reader import fetch_article, parse_feed
 
 app = FastAPI(title="Yaldonian API", version="1.0.5")
+logger = logging.getLogger("starpon.api")
 PUBLIC_LIMITS: dict[str, deque] = defaultdict(deque)
 PUBLIC_SEMAPHORE = asyncio.Semaphore(4)
 DB = os.environ["DATABASE_URL"]
@@ -118,8 +120,18 @@ async def public_chat(request: Request, body: dict[str, Any]):
     if model not in MODELS: model="starpon-qwen4"
     async with PUBLIC_SEMAPHORE:
         result=await chat({"model":model,"messages":msgs,"stream":False,"max_tokens":8192},f"Bearer {API_KEY}")
-    choice=result.get("choices",[{}])[0]
-    return {"content":choice.get("message",{}).get("content", ""),"model":result.get("model",model)}
+    choices=result.get("choices") or []
+    choice=choices[0] if choices and isinstance(choices[0],dict) else {}
+    message=choice.get("message") or {}
+    content=message.get("content")
+    if not isinstance(content,str) or not content.strip():
+        logger.warning(
+            "public_chat_empty_response requested_model=%s response_model=%s choices=%d finish_reason=%s message_keys=%s content_type=%s",
+            model, result.get("model", "unknown"), len(choices), choice.get("finish_reason", "unknown"),
+            sorted(message.keys()) if isinstance(message,dict) else [], type(content).__name__,
+        )
+        raise HTTPException(502,"The model returned an empty response. Please retry.")
+    return {"content":content,"model":result.get("model",model)}
 
 
 @app.get("/health")

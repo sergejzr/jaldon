@@ -777,12 +777,12 @@
       "sha256": "18393bf11871c221f01585f7655a6057bfe12839948023c0213a59af1088346c"
     },
     "deploy/omero-test/app/main.py": {
-      "bytes": 13298,
-      "sha256": "ff82a1ee93bbf655fb02520b8a4500f48a017162e9dd9baf760fe75b396fe142"
+      "bytes": 13986,
+      "sha256": "6e5c197902e804f8d467c01b7aef6d668644112bbc7089646236aa1fbc251a2e"
     },
     "deploy/omero-test/app/public.html": {
-      "bytes": 5762,
-      "sha256": "4b857863cb9dfc81bcdf74a1a89f28a330a7f697c4dcb12f92ff596938b2a5b3"
+      "bytes": 5870,
+      "sha256": "7c65ebedfb8587c150b2dc25e0a213fdbd0d3e6a1d7505b7217ec4af1272b933"
     },
     "deploy/omero-test/compose.yaml": {
       "bytes": 2462,
